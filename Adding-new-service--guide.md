@@ -1,6 +1,6 @@
 ## Add and configure service
 1.  Add and configure job transactable yml file to `marketplace_builder/transactable_types/` folder. Name it as `servicename`_job.yml
-> kugbiug
+
 2.  Add and configure service file `marketplace_builder/views/partials/job_wizard/services_json_string/`. Name it as `servicename`.liquid. Configure it according to: https://docs.google.com/spreadsheets/d/16Kb3HnhMauMsKC40zPh3RCpRSRbgOzM9wlp8mzyil2c/edit?ts=5b0e32b2#gid=829440734
 * Documentation for this json file: TBA. 
 
