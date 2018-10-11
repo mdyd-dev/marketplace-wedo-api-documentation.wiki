@@ -1,0 +1,33 @@
+## Add and configure service
+1.  Add and configure job transactable yml file to `marketplace_builder/transactable_types/` folder. Name it as `servicename`_job.yml
+2.  Add and configure service file `marketplace_builder/views/partials/job_wizard/services_json_string/`. Name it as `servicename`.liquid. Configure it according to: https://docs.google.com/spreadsheets/d/16Kb3HnhMauMsKC40zPh3RCpRSRbgOzM9wlp8mzyil2c/edit?ts=5b0e32b2#gid=829440734
+* Documentation for this json file: TBD. 
+
+3. Add and configure needed specific custom partials in `marketplace_builder/views/partials/job_wizard/servicename/` folder
+4. Create icon svg sprites .liquid file in `marketplace_builder/views/partials/job_wizard/svg_sprites`. Name it as `servicename`_icons.liquid
+
+## Update configurations
+1. Add service to user (provider) transactable `marketplace_builder/user_profile_types/provider.yml`
+2. Register service as valid in `marketplace_builder/form_configurations/seeker/define_job/service/create_job_draft_form.liquid`
+3. Register service as valid in `marketplace_builder/authorization_policies/job_category_must_be_valid.liquid`
+3. Add service into `marketplace_builder/graph_queries/current_user_services.graphql`
+3. Add service into `marketplace_builder/graph_queries/get_businesses.graphql` and `marketplace_builder/graph_queries/get_businesses_without_category.graphql`
+4. Add service into `marketplace_builder/views/partials/onboarding/categories.liquid` this will be visible in provider's account profile `/provider/profile/services`
+* add proper icon for new service that will be visible on provider's account profile services list. `images/icons/` Name it as `servicename`-icon.svg
+* add proper main icon `images/landing/category-icons/` Name it as `servicename`.svg
+
+### Add search keywords
+Add keywords for every sub category that need to be present in search.
+Liquid file: `marketplace_builder/views/partials/seeker/search_keywords.liquid`
+
+Keywords are listed here: 
+https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7dRUA/edit#gid=1163743972
+
+### Add landing pages configuration
+1. Create landing page here: `marketplace_builder/views/pages/landing`. 
+* Name it as: `servicename`.liquid
+* Add proper icons to subcategories.
+
+2. Add custom headers for every city in `marketplace_builder/views/partials/landing/_landing_headers.liquid`
+* according to: https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7dRUA/edit#gid=1186934279
+* add class in `marketplace-wedo/src/styles/components/_hero-header.scss` is-`servicename`-landing, set proper background
