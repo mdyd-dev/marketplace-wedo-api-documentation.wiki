@@ -35,3 +35,10 @@ https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7d
 * add class in `marketplace-wedo/src/styles/components/_hero-header.scss` name it `.is-servicename-landing`, set proper background for landing page
 
 3. Add list item in `marketplace_builder/views/pages/landing/seeker.liquid` in `.services-listing`
+
+## Assets check-list
+1. Icons for particular jobs / subservices
+2. Main round icon with dark background
+3. Landing page background
+4. Landing page icons for particular subservices (on round dark background)
+5. Icon for provider service picker
