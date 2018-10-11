@@ -42,3 +42,4 @@ https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7d
 3. Landing page background
 4. Landing page icons for particular subservices (on round dark background)
 5. Icon for provider service picker
+6. Icons for custom price modificators (dropdowns)
