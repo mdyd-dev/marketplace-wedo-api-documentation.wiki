@@ -15,7 +15,7 @@
 3. Add service into `marketplace_builder/graph_queries/get_businesses.graphql` and `marketplace_builder/graph_queries/get_businesses_without_category.graphql`
 4. Add service into `marketplace_builder/views/partials/onboarding/categories.liquid` this will be visible in provider's account profile `/provider/profile/services`
 * add proper icon for new service that will be visible on provider's account profile services list. `images/icons/` Name it as `servicename-icon.svg`
-* add proper main icon `images/landing/category-icons/` Name it as `servicename.svg`
+* add proper main icon `marketplace_builder/assets/images/landing/category-icons/` Name it as `servicename.svg`
 
 ### Add search keywords
 Add keywords for every sub category that need to be present in search.
