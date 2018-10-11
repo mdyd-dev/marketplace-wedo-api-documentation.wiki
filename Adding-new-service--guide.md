@@ -32,3 +32,5 @@ https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7d
 2. Add custom headers for every city in `marketplace_builder/views/partials/landing/_landing_headers.liquid`
 * according to: https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7dRUA/edit#gid=1186934279
 * add class in `marketplace-wedo/src/styles/components/_hero-header.scss` name it `.is-servicename-landing`, set proper background for landing page
+
+3. Add list item in `marketplace_builder/views/pages/landing/seeker.liquid` in `.services-listing`
