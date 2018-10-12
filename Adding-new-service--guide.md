@@ -3,9 +3,9 @@
 
 2.  Add and configure service file `marketplace_builder/views/partials/job_wizard/services_json_string/`. Name it as `servicename.liquid`. Configure it according to: https://docs.google.com/spreadsheets/d/16Kb3HnhMauMsKC40zPh3RCpRSRbgOzM9wlp8mzyil2c/edit?ts=5b0e32b2#gid=829440734
 * Documentation for this json file: TBA. 
-
-3. Add and configure needed specific custom partials in `marketplace_builder/views/partials/job_wizard/servicename/` folder
-4. Create icon svg sprites .liquid file in `marketplace_builder/views/partials/job_wizard/svg_sprites`. Name it as `servicename_icons.liquid`
+3. Add and configure form file into `marketplace_builder/form_configurations/seeker/define_job/service/` folder Name it as: `servicename_form.liquid`
+4. Add and configure needed specific custom partials in `marketplace_builder/views/partials/job_wizard/servicename/` folder
+5. Create icon svg sprites .liquid file in `marketplace_builder/views/partials/job_wizard/svg_sprites`. Name it as `servicename_icons.liquid`
 
 ## Update configurations
 1. Add service to user (provider) transactable `marketplace_builder/user_profile_types/provider.yml`
