@@ -17,6 +17,8 @@
 * add proper icon for new service that will be visible on provider's account profile services list. `images/icons/` Name it as `servicename-icon.svg`
 * add proper main icon `marketplace_builder/assets/images/landing/category-icons/` Name it as `servicename.svg`
 7. Add service into `marketplace_builder/views/partials/reports/categories.liquid`
+8. Add service into `marketplace_builder/form_configurations/provider/onboarding/services.liquid`
+9. Add service into `marketplace_builder/form_configurations/provider/profile/services.liquid`
 
 ## Add search keywords
 Add keywords for every sub category that need to be present in search.
