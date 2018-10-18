@@ -11,14 +11,17 @@
 1. Add service to user (provider) transactable `marketplace_builder/user_profile_types/provider.yml`
 2. Register service as valid in `marketplace_builder/form_configurations/seeker/define_job/service/create_job_draft_form.liquid`
 3. Register service as valid in `marketplace_builder/authorization_policies/job_category_must_be_valid.liquid`
-4. Add service into `marketplace_builder/graph_queries/current_user_services.graphql`
-5. Add service into `marketplace_builder/graph_queries/get_businesses.graphql` and `marketplace_builder/graph_queries/get_businesses_without_category.graphql`
-6. Add service into `marketplace_builder/views/partials/onboarding/categories.liquid` this will be visible in provider's account profile `/provider/profile/services`
+4. Add service into queries: 
+* `marketplace_builder/graph_queries/current_user_services.graphql`
+* `marketplace_builder/graph_queries/get_businesses.graphql` 
+* `marketplace_builder/graph_queries/get_businesses_without_category.graphql`
+* `marketplace_builder/graph_queries/get_provider_details.graphql`
+5. Add service into `marketplace_builder/views/partials/onboarding/categories.liquid` this will be visible in provider's account profile `/provider/profile/services`
 * add proper icon for new service that will be visible on provider's account profile services list. `images/icons/` Name it as `servicename-icon.svg`
 * add proper main icon `marketplace_builder/assets/images/landing/category-icons/` Name it as `servicename.svg`
-7. Add service into `marketplace_builder/views/partials/reports/categories.liquid`
-8. Add service into `marketplace_builder/form_configurations/provider/onboarding/services.liquid`
-9. Add service into `marketplace_builder/form_configurations/provider/profile/services.liquid`
+6. Add service into `marketplace_builder/views/partials/reports/categories.liquid`
+7. Add service into `marketplace_builder/form_configurations/provider/onboarding/services.liquid`
+8. Add service into `marketplace_builder/form_configurations/provider/profile/services.liquid`
 
 ## Add accreditations
 1. Add and configure needed accreditations into: `marketplace_builder/views/partials/provider/profile/accreditations.liquid`
