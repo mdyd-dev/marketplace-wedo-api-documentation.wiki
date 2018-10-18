@@ -20,6 +20,14 @@
 8. Add service into `marketplace_builder/form_configurations/provider/onboarding/services.liquid`
 9. Add service into `marketplace_builder/form_configurations/provider/profile/services.liquid`
 
+## Add accreditations
+1. Add and configure needed accreditations into: `marketplace_builder/views/partials/provider/profile/accreditations.liquid`
+2. Create accreditation form in `marketplace_builder/form_configurations/provider/profile/accreditations/`
+3. Add accreditation into graphql queries:
+* `marketplace_builder/graph_queries/get_provider_accreditations.graphql`
+* `marketplace_builder/graph_queries/get_provider_details.graphql`
+* `marketplace_builder/graph_queries/get_provider_strength_factors.graphql`
+
 ## Add search keywords
 Add keywords for every sub category that need to be present in search.
 Liquid file: `marketplace_builder/views/partials/seeker/search_keywords.liquid`
