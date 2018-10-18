@@ -27,6 +27,7 @@
 * `marketplace_builder/graph_queries/get_provider_accreditations.graphql`
 * `marketplace_builder/graph_queries/get_provider_details.graphql`
 * `marketplace_builder/graph_queries/get_provider_strength_factors.graphql`
+4. Add accreditation into: `marketplace_builder/user_profile_types/provider.yml`
 
 ## Add search keywords
 Add keywords for every sub category that need to be present in search.
