@@ -50,6 +50,9 @@ https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7d
 
 3. Add list item in `marketplace_builder/views/pages/landing/seeker.liquid` in `.services-listing`
 
+## Update Provider profile page
+1. Add category name (line: 165) into `/marketplace_builder/views/partials/profile/index.liquid`
+
 ## Assets check-list
 1. Icons for particular jobs / subservices
 2. Main round icon with dark background
@@ -57,3 +60,4 @@ https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7d
 4. Landing page icons for particular subservices (on round dark background)
 5. Icon for provider service picker
 6. Icons for custom price modificators (dropdowns)
+7. Icons for all matchable main services for provider profile page
