@@ -1,7 +1,7 @@
 ## Add and configure service
-1.  Add and configure job transactable yml file to `marketplace_builder/transactable_types/` folder. Name it as `servicename_job.yml`
+1. Add and configure job transactable yml file to `marketplace_builder/transactable_types/` folder. Name it as `servicename_job.yml`
 
-2.  Add and configure service file `marketplace_builder/views/partials/job_wizard/services_json_string/`. Name it as `servicename.liquid`. Configure it according to: https://docs.google.com/spreadsheets/d/16Kb3HnhMauMsKC40zPh3RCpRSRbgOzM9wlp8mzyil2c/edit?ts=5b0e32b2#gid=829440734
+2. Add and configure service file `marketplace_builder/views/partials/job_wizard/services_json_string/`. Name it as `servicename.liquid`. Configure it according to: https://docs.google.com/spreadsheets/d/16Kb3HnhMauMsKC40zPh3RCpRSRbgOzM9wlp8mzyil2c/edit?ts=5b0e32b2#gid=829440734
 * Documentation for this json file: TBA. 
 3. Add and configure form file into `marketplace_builder/form_configurations/seeker/define_job/service/` folder Name it as: `servicename_form.liquid`
 4. Add and configure needed specific custom partials in `marketplace_builder/views/partials/job_wizard/servicename/` folder
@@ -46,11 +46,6 @@ https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7d
 2. Add custom headers for every city in `marketplace_builder/views/partials/landing/_landing_headers.liquid`
 * according to: https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7dRUA/edit#gid=1186934279
 * add class in `marketplace-wedo/src/styles/components/_hero-header.scss` name it `.is-servicename-landing`, set proper background for landing page
-
-3. Add list item in `marketplace_builder/views/pages/landing/seeker.liquid` in `.services-listing`
-
-## Update Provider profile page
-1. Add category name (line: 165) into `/marketplace_builder/views/partials/profile/index.liquid`
 
 ## Assets check-list
 1. Icons for particular jobs / subservices
