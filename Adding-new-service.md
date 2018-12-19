@@ -52,7 +52,7 @@ https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7d
 
 ## Assets check-list
 1. Icons for particular jobs / subservices
-2. Main round icon with dark background
+2. Main round icon with dark background (https://drive.google.com/drive/u/1/folders/1M8dNLDF0zWea4xwrcG3Fmlx1OuhkzctX)
 3. Landing page background
 4. Landing page icons for particular subservices (on round dark background)
 5. Icon for provider service picker
