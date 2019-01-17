@@ -21,6 +21,7 @@
 5. Add service into `marketplace_builder/views/partials/reports/categories.liquid`
 6. Add service into `marketplace_builder/form_configurations/provider/onboarding/services.liquid`
 7. Add service into `marketplace_builder/form_configurations/provider/profile/services.liquid`
+8. Add specialists names by new category into `marketplace_builder/views/partials/shared/provider-category-constants.liquid`
 
 ## Add accreditations
 1. Add and configure needed accreditations into: `marketplace_builder/views/partials/provider/profile/accreditations.liquid`
