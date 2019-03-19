@@ -58,4 +58,4 @@ https://docs.google.com/spreadsheets/d/1C8g4tCJNbrnEc4cBvA3MNsMDYJmxxXqS7A8weR7d
 4. Landing page icons for particular subservices (on round dark background)
 5. Icon for provider service picker (https://drive.google.com/drive/u/1/folders/1Rt9lUeBBlZN-rnDEEc7EgOZR-VwEAXtl)
 6. Icons for custom price modificators (dropdowns) (https://drive.google.com/drive/u/1/folders/1AJ957PiBCQw4gKn1MjNWNPY3los90R1x)
-7. Icons for all matchable main services for provider profile page
+7. Icons for all matchable main services for provider profile page (if not provider we can use icons from pt. 1)
