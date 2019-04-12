@@ -19,9 +19,10 @@
 * add proper icon for new service that will be visible on provider's account profile services list. `images/icons/` Name it as `servicename-icon.svg`
 * add proper main icon `marketplace_builder/assets/images/landing/category-icons/` Name it as `servicename.svg`
 5. Add service into `marketplace_builder/views/partials/reports/categories.liquid`
-6. Add service into `marketplace_builder/form_configurations/provider/onboarding/services.liquid`
-7. Add service into `marketplace_builder/form_configurations/provider/profile/services.liquid`
-8. Add specialists names by new category into `marketplace_builder/views/partials/shared/provider-category-constants.liquid`
+6. Add service name into `marketplace_builder/views/partials/reports/simple_provider_data.liquid` line: 3
+7. Add service into `marketplace_builder/form_configurations/provider/onboarding/services.liquid`
+8. Add service into `marketplace_builder/form_configurations/provider/profile/services.liquid`
+9. Add specialists names by new category into `marketplace_builder/views/partials/shared/provider-category-constants.liquid`
 
 ## Add accreditations
 1. Add and configure needed accreditations into: `marketplace_builder/views/partials/provider/profile/accreditations.liquid`
