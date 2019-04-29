@@ -83,3 +83,17 @@ Fields that are present only for "requests as a provider"
 | Field name  | Type | Description |
 | --- | --- | --- |
 | creator_id | `string` | Unique id for creator (seeker) of this job |
+
+## Services special fields
+
+Fields that are present only for particular services eg. handyperson, building
+
+### architectdrafting
+| Field name  | Type | Description |
+| --- | --- | --- |
+| concept_design | `boolean` |  |
+| concept_resource_consent_plans | `boolean` |  |
+| concept_consent_full_construction | `boolean` |  |
+| 3d_modelling_visualisation | `boolean` |  |
+| consent_planning_service | `boolean` |  |
+| architectdrafting_other | `boolean` |  |
