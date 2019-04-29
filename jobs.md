@@ -1,6 +1,6 @@
 ## Topics
 * [Schema](#schema)
-* List jobs
+* [List jobs](#list-jobs)
 * Create a Job
 * Retrieve a Job
 * Update a Job
