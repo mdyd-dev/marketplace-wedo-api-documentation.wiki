@@ -66,6 +66,12 @@ The schema defines all the fields that exist for a `job` object.
 
 ## Update a Job
 
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| id | Unique id for the job |
+| ... | |
+
 ### Definition
 
-**PUT /api/v1/jobs**
+**PUT /api/v1/jobs/\<id\>**
