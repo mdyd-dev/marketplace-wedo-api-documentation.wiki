@@ -16,6 +16,7 @@ The schema defines all the fields that exist for a `job` object.
 
 | Field name  | Type | Description |
 | --- | --- | --- |
+| id | `string` | |
 | current_payment_request_id  | `string`  | |
 | service_category  | `string`  | |
 | service_subcategory  | `string`  | |
