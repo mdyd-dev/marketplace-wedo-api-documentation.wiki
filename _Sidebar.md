@@ -1,1 +1,5 @@
-endpoints
+Endpoints
+
+* user
+* * login
+* * logout
