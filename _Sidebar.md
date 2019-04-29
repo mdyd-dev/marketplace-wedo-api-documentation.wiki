@@ -1,5 +1,4 @@
 Endpoints
 
 * user
-  * login
-  * logout
+* jobs
