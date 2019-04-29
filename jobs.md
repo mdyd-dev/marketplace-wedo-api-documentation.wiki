@@ -8,7 +8,7 @@
 * Seeker special fields
 * Provider special fields
 * Services special fields
-  * Handyperson
+  * architectdrafting
 
 
 ## Schema
