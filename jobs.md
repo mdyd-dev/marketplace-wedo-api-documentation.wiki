@@ -29,3 +29,9 @@ The schema defines all the fields that exist for a `job` object.
 | date_time_description  | `string`  | |
 | total_cost_estimate_from  | `integer`  | |
 | total_cost_estimate_to  | `integer`  | |
+
+## List jobs
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| page | Current page of the collection. Default `1` |
