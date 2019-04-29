@@ -3,7 +3,7 @@
 * [List jobs](#list-jobs)
 * [Create a Job](#create-a-job)
 * [Retrieve a Job](#retrieve-a-job)
-* Update a Job
+* [Update a Job](#update-a-job)
 * Delete a Job
 * Seeker special fields
 * Provider special fields
