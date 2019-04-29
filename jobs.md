@@ -20,6 +20,7 @@ The schema defines all the fields that exist for a `job` object.
 | current_payment_request_id  | `string`  | |
 | service_category  | `string`  | |
 | service_subcategory  | `string`  | |
+| location  | `address`  | _provide address type format_ |
 | description  | `text`  | |
 | status  | `string`  | _provide possible statuses_ |
 | define_job_draft_at  | `datetime`  | |
