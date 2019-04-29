@@ -107,3 +107,31 @@ Fields that are present only for particular services eg. handyperson, building
 | block_foundations | `boolean` |  |
 | brick_block_fireplaces | `boolean` |  |
 | bricklaying_other | `boolean` |  |
+
+### building
+| Field name  | Type | Description |
+| --- | --- | --- |
+| decking_width | `float` |  |
+| decking_length | `float` |  |
+| decking_type | `string` |  |
+| decking_state | `string` |  |
+| decking_conditions | `boolean` |  |
+| retaining_length | `float` |  |
+| retaining_height_opt_1 | `boolean` |  |
+| retaining_height_opt_2 | `boolean` |  |
+| retaining_height_opt_3 | `boolean` |  |
+| retaining_height_opt_4 | `boolean` |  |
+| brick_block_fireplaces | `boolean` |  |
+| fencing_length | `float` |  |
+| fencing_height | `float` |  |
+| fencing_finish | `string` |  |
+| fencing_gates_opt_1 | `boolean` |  |
+| fencing_gates_opt_2 | `boolean` |  |
+| fencing_gates_opt_3 | `boolean` |  |
+| fencing_is_automated | `boolean` |  |
+| is_new_home | `boolean` |  |
+| project_size | `float` |  |
+| home_style_opt_1 | `boolean` |  |
+| home_style_opt_2 | `boolean` |  |
+| home_style_opt_3 | `boolean` |  |
+| building_other | `boolean` |  |
