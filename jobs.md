@@ -75,3 +75,5 @@ The schema defines all the fields that exist for a `job` object.
 ### Definition
 
 **PUT /api/v1/jobs/\<id\>**
+
+## Seeker special fields
