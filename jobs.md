@@ -5,6 +5,10 @@
 * Retrieve a Job
 * Update a Job
 * Delete a Job
+* Seeker special fields
+* Provider special fields
+* Services special fields
+  * Handyperson
 
 
 ## Schema
