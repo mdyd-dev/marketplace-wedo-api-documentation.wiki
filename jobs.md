@@ -19,4 +19,13 @@ The schema defines all the fields that exist for a `job` object.
 | current_payment_request_id  | `string`  | |
 | service_category  | `string`  | |
 | service_subcategory  | `string`  | |
-| location  | `address`  | |
+| description  | `text`  | |
+| status  | `string`  | _provide possible statuses_ |
+| awarded_at  | `datetime`  | |
+| withdrawn_at  | `datetime`  | |
+| expired_at  | `datetime`  | |
+| date_time_preference  | `string`  | |
+| date_time_preference_specific_date  | `date`  | |
+| date_time_description  | `string`  | |
+| total_cost_estimate_from  | `integer`  | |
+| total_cost_estimate_to  | `integer`  | |
