@@ -51,3 +51,9 @@ The schema defines all the fields that exist for a `job` object.
 ### Definition
 
 **POST /api/v1/jobs**
+
+## Retrieve a Job
+
+### Definition
+
+**GET /api/v1/jobs/<id>**
