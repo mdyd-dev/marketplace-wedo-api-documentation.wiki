@@ -35,3 +35,5 @@ The schema defines all the fields that exist for a `job` object.
 | Name  | Description |
 | --- | --- | 
 | page | Current page of the collection. Default: `1` |
+| per_page | Maximum number of items to be returned in result set. Default: `20` |
+| search | Limit results to those matching a string. |
