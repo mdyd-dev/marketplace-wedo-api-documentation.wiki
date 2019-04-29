@@ -1,4 +1,4 @@
 Endpoints
 
 * user
-* jobs
+* [jobs](/jobs)
