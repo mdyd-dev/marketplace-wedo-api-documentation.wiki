@@ -16,5 +16,5 @@ The schema defines all the fields that exist for a post object.
 
 | Field name  | Type | Description |
 | --- | --- | --- |
-| Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | |
+| current_payment_request_id  | `string`  | |
+| service_category  | `string`  | |
