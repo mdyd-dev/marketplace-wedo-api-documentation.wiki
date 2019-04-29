@@ -12,7 +12,7 @@
 
 
 ## Schema
-The schema defines all the fields that exist for a post object.
+The schema defines all the fields that exist for a `job` object.
 
 | Field name  | Type | Description |
 | --- | --- | --- |
