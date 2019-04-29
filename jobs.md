@@ -10,6 +10,7 @@
 * [Services special fields](#services-special-fields)
   * [architectdrafting](#architectdrafting)
   * [bricklaying](#bricklaying)
+  * [building](#building)
 
 
 ## Schema
