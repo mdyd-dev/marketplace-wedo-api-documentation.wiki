@@ -2,7 +2,7 @@
 * [Schema](#schema)
 * [List jobs](#list-jobs)
 * [Create a Job](#create-a-job)
-* Retrieve a Job
+* [Retrieve a Job](#retrieve-a-job)
 * Update a Job
 * Delete a Job
 * Seeker special fields
