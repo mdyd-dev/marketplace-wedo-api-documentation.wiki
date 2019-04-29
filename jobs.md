@@ -30,6 +30,7 @@ The schema defines all the fields that exist for a `job` object.
 | total_cost_estimate_from  | `integer`  | |
 | total_cost_estimate_to  | `integer`  | |
 
+
 ## List jobs
 ### Arguments
 | Name  | Description |
@@ -39,3 +40,7 @@ The schema defines all the fields that exist for a `job` object.
 | search | Limit results to those matching a string. |
 | order | Order sort attribute ascending or descending. `desc` or `asc`. Default: `desc` |
 | orderby | Sort collection by object attribute. Default: `define_job_draft_at`. One of: _provide proper fields_ |
+
+### Definition
+
+**GET /api/v1/jobs**
