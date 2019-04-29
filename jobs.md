@@ -6,7 +6,7 @@
 * [Update a Job](#update-a-job)
 * Delete a Job
 * Seeker special fields
-* Provider special fields
+* [Provider special fields](#provider-special-fields)
 * Services special fields
   * architectdrafting
 
