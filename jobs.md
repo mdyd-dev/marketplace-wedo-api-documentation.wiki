@@ -54,6 +54,11 @@ The schema defines all the fields that exist for a `job` object.
 
 ## Retrieve a Job
 
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| id | Unique id for the job |
+
 ### Definition
 
 **GET /api/v1/jobs/<id>**
