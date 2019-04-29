@@ -23,7 +23,7 @@ The schema defines all the fields that exist for a `job` object.
 | location  | `address`  | _provide address type format_ |
 | description  | `text`  | |
 | status  | `string`  | _provide possible statuses_ |
-| define_job_draft_at  | `datetime`  | |
+| created_at  | `datetime`  | |
 | withdrawn_at  | `datetime`  | |
 | expired_at  | `datetime`  | |
 | date_time_preference  | `string`  | |
@@ -76,4 +76,10 @@ The schema defines all the fields that exist for a `job` object.
 
 **PUT /api/v1/jobs/\<id\>**
 
-## Seeker special fields
+## Provider special fields
+
+Fields that are present only for "requests as a provider"
+
+| Field name  | Type | Description |
+| --- | --- | --- |
+| creator_id | `string` | Unique id for creator (seeker) of this job |
