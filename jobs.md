@@ -1,10 +1,10 @@
 ## Topics
-Schema
-List jobs
-Create a Job
-Retrieve a Job
-Update a Job
-Delete a Job
+* Schema
+* List jobs
+* Create a Job
+* Retrieve a Job
+* Update a Job
+* Delete a Job
 
 
 ## Schema
