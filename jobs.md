@@ -97,3 +97,13 @@ Fields that are present only for particular services eg. handyperson, building
 | 3d_modelling_visualisation | `boolean` |  |
 | consent_planning_service | `boolean` |  |
 | architectdrafting_other | `boolean` |  |
+
+### bricklaying
+| Field name  | Type | Description |
+| --- | --- | --- |
+| brick_block_walls_fencing | `boolean` |  |
+| brick_block_retaining_walls | `boolean` |  |
+| brick_paver_paving_pathways | `boolean` |  |
+| block_foundations | `boolean` |  |
+| brick_block_fireplaces | `boolean` |  |
+| bricklaying_other | `boolean` |  |
