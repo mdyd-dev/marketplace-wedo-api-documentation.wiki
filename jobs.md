@@ -34,4 +34,4 @@ The schema defines all the fields that exist for a `job` object.
 ### Arguments
 | Name  | Description |
 | --- | --- | 
-| page | Current page of the collection. Default `1` |
+| page | Current page of the collection. Default: `1` |
