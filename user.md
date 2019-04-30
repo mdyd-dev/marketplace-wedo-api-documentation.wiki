@@ -4,7 +4,12 @@
 
 POST /api/v1/user/login
 
-?user=user&password=pass
+### Request body:
+
+| Field | Description |
+| --- | --- |
+| login |  |
+| password |  |
 
 ### Response
 
