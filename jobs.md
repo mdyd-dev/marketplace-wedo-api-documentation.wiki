@@ -133,6 +133,8 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 `$ curl -X PUT https://wedo.co.nz/api/v1/jobs/<id> -d '{"service_category":"handyperson"}'`
 
+***
+
 ## Provider special fields
 
 Fields that are present only for "requests as a provider"
@@ -140,6 +142,8 @@ Fields that are present only for "requests as a provider"
 | Field name  | Type | Description |
 | --- | --- | --- |
 | creator_id | `string` | Unique id for creator (seeker) of this job |
+
+***
 
 ## Services special fields
 
