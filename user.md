@@ -16,7 +16,7 @@ POST /api/v1/user/login
 | Field | Description |
 | --- | --- |
 | user_id | unique ID of authenticated user |
-| token | JWT will be used to authorize any request |
+| token | JWT that will be used to authorize any request |
 
 ### Errors
 
@@ -27,3 +27,11 @@ POST /api/v1/user/login
 Use retrieved `json web token` to authorize requests sending it via header:
 
 `Authorization: 'Bearer <token>'`
+
+## Logout
+
+Logs out current user
+
+### Definition:
+
+GET /api/v1/user/logout
