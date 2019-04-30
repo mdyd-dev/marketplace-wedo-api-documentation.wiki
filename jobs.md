@@ -137,3 +137,16 @@ Fields that are present only for particular services eg. handyperson, building
 | home_style_opt_2 | `boolean` |  |
 | home_style_opt_3 | `boolean` |  |
 | building_other | `boolean` |  |
+
+### carpetcleaning
+| Field name  | Type | Description |
+| --- | --- | --- |
+| standard_sized_rooms | `integer` |  |
+| large_rooms_hallways | `integer` |  |
+| large_rugs | `integer` |  |
+| small_rugs_runners | `integer` |  |
+| dinning_chairs | `integer` |  |
+| single_seat_couch_sofa | `integer` |  |
+| double_seat_couch_sofa | `integer` |  |
+| triple_seat_couch_sofa | `integer` |  |
+| carpet_cleaning_other | `integer` |  |
