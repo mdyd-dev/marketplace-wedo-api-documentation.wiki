@@ -84,11 +84,7 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 ### Example request
 
-`$ curl -X POST https://wedo.co.nz/api/v1/jobs/<id> -d '
-{"service_category":"handyperson", "date_time_preference_specific_date": null}'
-
-
-`
+`$ curl -X POST https://wedo.co.nz/api/v1/jobs/<id>`
 
 ***
 
