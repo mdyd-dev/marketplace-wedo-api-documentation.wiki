@@ -336,3 +336,53 @@ Fields that are present only for particular services eg. handyperson, building
 | vinyl_or_linoleum_laying | `boolean` | |
 | repair_patch | `boolean` | |
 | flooring_other | `boolean` | |
+
+### gardening
+| Field name  | Type | Description |
+| --- | --- | --- |
+| lawn_mowing_size_small | `boolean` ||
+| lawn_mowing_size_medium | `boolean` ||
+| lawn_mowing_size_large | `boolean` ||
+| lawn_mowing_size_x_large | `boolean` ||
+| lawn_mowing_edging_clipped | `boolean` ||
+| lawn_mowing_clippings_removed | `boolean` ||
+| lawn_mowing_weed_spraying | `boolean` ||
+| lawn_mowing_frequency_string | `string` ||
+| lawn_mowing_frequency_repeat_every | `integer` ||
+| lawn_mowing_frequency_repeat_unit | `string` ||
+| hedge_trimming_height | `float` ||
+| hedge_trimming_length | `float` ||
+| hedge_trimming_sides | `string` ||
+| hedge_trimming_last_trimmed | `string` ||
+| hedge_trimming_remove_greenwaste | `boolean` ||
+| hedge_trimming_non_standard_shaping | `boolean` ||
+| general_rose_prunning | `integer` ||
+| general_shrub_prunning | `integer` ||
+| general_small_tree_prunning | `integer` ||
+| general_laying_weedmat | `integer` ||
+| general_weeding | `integer` ||
+| general_tree_planting | `integer` ||
+| general_irrigation | `boolean` ||
+| general_garden_labouring | `integer` ||
+| lawn_laying_size_small | `boolean` ||
+| lawn_laying_size_medium | `boolean` ||
+| lawn_laying_size_large | `boolean` ||
+| lawn_laying_size_x_large | `boolean` ||
+| lawn_laying_lawn_laid | `string` ||
+| lawn_laying_soil_condition | `string` ||
+| lawn_repair_size_small | `boolean` ||
+| lawn_repair_size_medium | `boolean` ||
+| lawn_repair_size_large | `boolean` ||
+| lawn_repair_size_x_large | `boolean` ||
+| lawn_repair_weeding | `boolean` ||
+| lawn_repair_over_seeding | `boolean` ||
+| lawn_repair_aeration | `boolean` ||
+| lawn_repair_insect_control | `boolean` ||
+| lawn_repair_minor_grass | `boolean` ||
+| lawn_repair_other | `boolean` ||
+| arborist_weeding | `boolean` ||
+| arborist_over_seeding | `boolean` ||
+| arborist_aeration | `boolean` ||
+| arborist_insect_control | `boolean` ||
+| arborist_minor_grass | `boolean` ||
+| arborist_other | `boolean` ||
