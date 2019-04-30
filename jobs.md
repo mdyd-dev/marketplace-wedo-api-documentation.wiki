@@ -327,3 +327,12 @@ Fields that are present only for particular services eg. handyperson, building
 | electrical_appliance_washer | `boolean` | |
 | electrical_appliance_heating | `boolean` | |
 | electrical_appliance_other_appliance | `boolean` | |
+
+### flooring
+| Field name  | Type | Description |
+| --- | --- | --- |
+| carpet_laying | `boolean` | |
+| timber_laying | `boolean` | |
+| vinyl_or_linoleum_laying | `boolean` | |
+| repair_patch | `boolean` | |
+| flooring_other | `boolean` | |
