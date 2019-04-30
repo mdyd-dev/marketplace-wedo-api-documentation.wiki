@@ -76,8 +76,8 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | current_payment_request_id  | |
 | service_category  | |
 | service_subcategory  | |
-| location  | `address`  | _provide address type format_ |
-| description  | `text`  | |
+| location  | _provide address type format_ |
+| description  | |
 | status  | _provide possible statuses_ |
 | withdrawn_at  |  |
 | date_time_preference  |  |
@@ -85,6 +85,8 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | date_time_description  |  |
 | total_cost_estimate_from  | |
 | total_cost_estimate_to  | |
+
+Depending on `service_category` and `service_subcategory` there are available special fields by job service category: [Services special fields](#services-special-fields)
 
 ### Definition
 
