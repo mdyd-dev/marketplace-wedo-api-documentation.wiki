@@ -50,6 +50,9 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 **GET /api/v1/jobs**
 
+### Example Request
+`$ curl https://wedo.co.nz/api/v1/jobs?page=3&per_page=25`
+
 ## Create a Job
 
 ### Definition
