@@ -67,6 +67,9 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 **GET /api/v1/jobs/\<id\>**
 
+###Example Request
+`$ curl https://wedo.co.nz/api/v1/jobs/<id>`
+
 ## Update a Job
 
 ### Arguments
