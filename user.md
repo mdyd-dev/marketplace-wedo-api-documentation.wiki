@@ -22,7 +22,6 @@ POST /api/v1/user/login
 
 ***
 
-
 ## Authorization
 
 Use retrieved `json web token` to authorize requests sending it via header:
