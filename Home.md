@@ -1,4 +1,4 @@
 # ToC
 
-* Adding new service
+* [Adding new service](mdyd-dev/marketplace-wedo/wiki/Adding-new-service)
 * WeDo API
