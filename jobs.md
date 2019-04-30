@@ -60,9 +60,33 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 ## Create a Job
 
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| current_payment_request_id  | |
+| service_category  | |
+| service_subcategory  | |
+| location  | _provide address type format_ |
+| description  | |
+| status  | _provide possible statuses_ |
+| withdrawn_at  |  |
+| date_time_preference  |  |
+| date_time_preference_specific_date  | |
+| date_time_description  |  |
+| total_cost_estimate_from  | |
+| total_cost_estimate_to  | |
+
+Depending on `service_category` and `service_subcategory` there are available special fields by job service category: [Services special fields](#services-special-fields)
+
 ### Definition
 
 **POST /api/v1/jobs**
+
+### Example request
+
+`$ curl -X POST https://wedo.co.nz/api/v1/jobs/<id> -d '{"service_category":"handyperson"}'`
+
+***
 
 ## Retrieve a Job
 
@@ -105,7 +129,7 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 ### Example request
 
-`$ curl -X POST https://wedo.co.nz/api/v1/jobs/<id> -d '{"service_category":"handyperson"}'`
+`$ curl -X PUT https://wedo.co.nz/api/v1/jobs/<id> -d '{"service_category":"handyperson"}'`
 
 ## Provider special fields
 
