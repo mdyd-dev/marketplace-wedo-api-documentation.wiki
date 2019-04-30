@@ -90,6 +90,10 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 **PUT /api/v1/jobs/\<id\>**
 
+### Example request
+
+`$ curl -X POST https://wedo.co.nz/api/v1/jobs/<id> -d '{"service_category":"handyperson"}'`
+
 ## Provider special fields
 
 Fields that are present only for "requests as a provider"
