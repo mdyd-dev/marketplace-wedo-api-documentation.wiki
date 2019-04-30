@@ -4,8 +4,8 @@
 * [Create a Job](#create-a-job)
 * [Retrieve a Job](#retrieve-a-job)
 * [Update a Job](#update-a-job)
-* Delete a Job
-* Seeker special fields
+* ?Delete a Job
+* ?Seeker special fields
 * [Provider special fields](#provider-special-fields)
 * [Services special fields](#services-special-fields)
   * [architectdrafting](#architectdrafting)
