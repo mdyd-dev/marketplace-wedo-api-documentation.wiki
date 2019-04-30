@@ -10,7 +10,10 @@ POST /api/v1/user/login
 
 | Field | Description |
 | --- | --- |
-| user_id |  |
+| user_id | unique ID of authenticated user |
+| token | JWT will be used to authorize any request |
+
+### Errors
 
 ***
 
