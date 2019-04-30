@@ -231,11 +231,16 @@ Fields that are present only for particular services eg. handyperson, building
 | frequency_string | `string` |  |
 | frequency_repeat_every | `integer` |  |
 | frequency_repeat_unit | `string` |  |
-| --- | --- | --- |
 | house_size_small | `boolean` |  |
 | house_size_medium | `boolean` |  |
 | house_size_large | `boolean` |  |
 | bed_making_and_changing | `integer` |  |
-| interior_windows | `integer` |  |
-| access_to_power | `boolean` |  |
-| access_to_water | `boolean` |  |
+| carpet_shampoo | `integer` |  |
+| blinds | `integer` |  |
+| loundry | `boolean` |  |
+| ironing | `boolean` |  |
+| dishes | `boolean` |  |
+| fridge | `boolean` |  |
+| oven | `boolean` |  |
+| walls_and_skirtings | `boolean` |  |
+| garage | `boolean` |  |
