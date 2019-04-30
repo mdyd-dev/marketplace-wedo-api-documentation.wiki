@@ -73,7 +73,18 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | Name  | Description |
 | --- | --- | 
 | id | Unique id for the job |
-| ... | |
+| current_payment_request_id  | |
+| service_category  | |
+| service_subcategory  | |
+| location  | `address`  | _provide address type format_ |
+| description  | `text`  | |
+| status  | _provide possible statuses_ |
+| withdrawn_at  |  |
+| date_time_preference  |  |
+| date_time_preference_specific_date  | |
+| date_time_description  |  |
+| total_cost_estimate_from  | |
+| total_cost_estimate_to  | |
 
 ### Definition
 
