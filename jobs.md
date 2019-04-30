@@ -150,3 +150,18 @@ Fields that are present only for particular services eg. handyperson, building
 | double_seat_couch_sofa | `integer` |  |
 | triple_seat_couch_sofa | `integer` |  |
 | carpet_cleaning_other | `integer` |  |
+
+### carwashing
+| Field name  | Type | Description |
+| --- | --- | --- |
+| car_size_small | `boolean` |  |
+| car_size_wagon | `boolean` |  |
+| car_size_suv | `boolean` |  |
+| exterior_vehicle_wash | `boolean` |  |
+| mag_tyre_polish_and_shine | `boolean` |  |
+| polish_exterior_trim | `boolean` |  |
+| exterior_wax_polish | `boolean` |  |
+| interior_vacuuming | `boolean` |  |
+| interior_polish_and_glass_clean | `boolean` |  |
+| access_to_power | `boolean` |  |
+| access_to_water | `boolean` |  |
