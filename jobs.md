@@ -44,7 +44,7 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | per_page | Maximum number of items to be returned in result set. Default: `20` |
 | search | Limit results to those matching a string. |
 | order | Order sort attribute ascending or descending. `desc` or `asc`. Default: `desc` |
-| orderby | Sort collection by object attribute. Default: `define_job_draft_at`. One of: _provide proper fields_ |
+| orderby | Sort collection by object attribute. Default: `created_at`. One of: _provide proper fields_ |
 
 ### Definition
 
