@@ -37,6 +37,8 @@ The schema defines all the fields that exist for a `job` object.
 Depending on `service_category` and `service_subcategory` there are available special fields by job service category: [Services special fields](#services-special-fields)
 
 
+***
+
 
 ## List jobs
 ### Arguments
