@@ -628,3 +628,35 @@ Fields that are present only for particular services eg. handyperson, building
 | plumbing_repair_gas_heater_has_gas | `boolean` ||
 | plumbing_repair_insinkerator | `boolean` ||
 | plumbing_repair_insinkerator_has_gas | `boolean` ||
+
+### roofing
+| Field name  | Type | Description |
+| --- | --- | --- |
+| new_small_house | `boolean` ||
+| new_medium_house | `boolean` ||
+| new_large_house | `boolean` ||
+| new_single_level_home | `boolean` ||
+| new_two_story_home | `boolean` ||
+| new_three_or_more_story_home | `boolean` ||
+| new_iron | `boolean` ||
+| new_concrete_tiles | `boolean` ||
+| new_metal_tiles | `boolean` ||
+| new_other | `boolean` ||
+| re_small_house | `boolean` ||
+| re_medium_house | `boolean` ||
+| re_large_house | `boolean` ||
+| re_single_level_home | `boolean` ||
+| re_two_story_home | `boolean` ||
+| re_three_or_more_story_home | `boolean` ||
+| demolition_removal_costs | `boolean` ||
+| re_iron | `boolean` ||
+| re_concrete_tiles | `boolean` ||
+| re_metal_tiles | `boolean` ||
+| re_other | `boolean` ||
+| repair_moss_treatment | `boolean` ||
+| repair_roof_coating | `boolean` ||
+| repair_plus_scaffold_costs | `boolean` ||
+| repair_iron | `boolean` ||
+| repair_concrete_tiles | `boolean` ||
+| repair_metal_tiles | `boolean` ||
+| repair_other | `boolean` ||
