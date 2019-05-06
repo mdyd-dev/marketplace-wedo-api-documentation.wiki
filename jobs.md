@@ -576,3 +576,55 @@ Fields that are present only for particular services eg. handyperson, building
 | roof_type_concrete | `boolean` ||
 | roof_type_metal | `boolean` ||
 | roof_type_other | `boolean` ||
+
+### plumbing
+| Field name  | Type | Description |
+| --- | --- | --- |
+| plumbing_install_taps | `integer` ||
+| plumbing_install_vanity | `integer` ||
+| plumbing_install_water_filter | `integer` ||
+| plumbing_install_bath | `integer` ||
+| plumbing_install_shower | `integer` ||
+| plumbing_install_toilet | `integer` ||
+| plumbing_install_whole_home_water_filtration | `boolean` ||
+| plumbing_install_gutters_and_downpipes | `integer` ||
+| plumbing_install_hot_water_system_electric | `boolean` ||
+| plumbing_install_hot_water_system | `boolean` ||
+| plumbing_install_hot_water_system_has_gas | `boolean` ||
+| plumbing_install_other | `boolean` ||
+| plumbing_install_washing_machine | `boolean` ||
+| plumbing_install_washing_machine_has_gas | `boolean` ||
+| plumbing_install_fridge | `boolean` ||
+| plumbing_install_fridge_has_gas | `boolean` ||
+| plumbing_install_dishwasher | `boolean` ||
+| plumbing_install_dishwasher_has_gas | `boolean` ||
+| plumbing_install_gas_stove | `boolean` ||
+| plumbing_install_gas_stove_has_gas | `boolean` ||
+| plumbing_install_gas_heater | `boolean` ||
+| plumbing_install_gas_heater_has_gas | `boolean` ||
+| plumbing_install_insinkerator | `boolean` ||
+| plumbing_install_insinkerator_has_gas | `boolean` ||
+| plumbing_repair_taps | `integer` ||
+| plumbing_repair_vanity | `integer` ||
+| plumbing_repair_water_filter | `integer` ||
+| plumbing_repair_bath | `integer` ||
+| plumbing_repair_shower | `integer` ||
+| plumbing_repair_toilet | `integer` ||
+| plumbing_repair_whole_home_water_filtration | `boolean` ||
+| plumbing_repair_gutters_and_downpipes | `integer` ||
+| plumbing_repair_hot_water_system_electric | `boolean` ||
+| plumbing_repair_hot_water_system | `boolean` ||
+| plumbing_repair_hot_water_system_has_gas | `boolean` ||
+| plumbing_repair_other | `boolean` ||
+| plumbing_repair_washing_machine | `boolean` ||
+| plumbing_repair_washing_machine_has_gas | `boolean` ||
+| plumbing_repair_fridge | `boolean` ||
+| plumbing_repair_fridge_has_gas | `boolean` ||
+| plumbing_repair_dishwasher | `boolean` ||
+| plumbing_repair_dishwasher_has_gas | `boolean` ||
+| plumbing_repair_gas_stove | `boolean` ||
+| plumbing_repair_gas_stove_has_gas | `boolean` ||
+| plumbing_repair_gas_heater | `boolean` ||
+| plumbing_repair_gas_heater_has_gas | `boolean` ||
+| plumbing_repair_insinkerator | `boolean` ||
+| plumbing_repair_insinkerator_has_gas | `boolean` ||
