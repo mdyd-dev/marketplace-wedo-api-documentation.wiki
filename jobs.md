@@ -584,10 +584,10 @@ Fields that are present only for particular services eg. handyperson, building
 | size_small | `boolean` ||
 | size_medium | `boolean` ||
 | size_large | `boolean` ||
-| joinery_need_paiting | `boolean` ||
-| unpainted | `boolean` ||
-| painted_good_condition | `boolean` ||
-| painted_poor_condition | `boolean` ||
+| walls | `boolean` ||
+| ceilings | `boolean` ||
+| trim | `boolean` ||
+| joinery | `boolean` ||
 
 ### plumbing
 | Field name  | Type | Description |
