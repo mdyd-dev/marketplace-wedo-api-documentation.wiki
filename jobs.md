@@ -403,3 +403,21 @@ Fields that are present only for particular services eg. handyperson, building
 | gib_board_supply_fix | `boolean` ||
 | repair_patch | `boolean` ||
 | gibplastering_other | `boolean` ||
+
+### handyperson
+| Field name  | Type | Description |
+| --- | --- | --- |
+| handyperson_general_help | integer ||
+| handyperson_rubbish_removal | integer ||
+| handyperson_waterblasting | integer ||
+| handyperson_wall_mount_tv | integer ||
+| handyperson_concrete_laying | integer ||
+| handyperson_flatpack_assembly | integer ||
+| handyperson_skirting_scotia | integer ||
+| handyperson_lock_window_door | integer ||
+| handyperson_patching_holes | integer ||
+| handyperson_small_tiling | integer ||
+| handyperson_small_painting | integer ||
+| handyperson_shelving | integer ||
+| handyperson_picture_hanging | integer ||
+| handyperson_fit_doors | integer ||
