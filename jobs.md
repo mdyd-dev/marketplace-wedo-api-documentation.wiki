@@ -660,3 +660,22 @@ Fields that are present only for particular services eg. handyperson, building
 | repair_concrete_tiles | `boolean` ||
 | repair_metal_tiles | `boolean` ||
 | repair_other | `boolean` ||
+
+### tiling
+| Field name  | Type | Description |
+| --- | --- | --- |
+| areas_to_tile | array of `area_to_tile` ||
+
+### tiling `area_to_tile`
+| Field name  | Type | Description |
+| --- | --- | --- |
+| tile_surface_area | `float` ||
+| tile_size_small | `boolean` ||
+| tile_size_medium | `boolean` ||
+| tile_size_large | `boolean` ||
+| tile_mosaic | `boolean` ||
+| tile_unique | `boolean` ||
+| re_grouting_existing | `boolean` ||
+| sealing_existing | `boolean` ||
+| tiling_other | `boolean` ||
+| tile_waterproofing | `boolean` ||
