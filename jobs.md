@@ -391,8 +391,7 @@ Fields that are present only for particular services eg. handyperson, building
 ### gardening arborits_tree
 | Field name  | Type | Description |
 | --- | --- | --- |
-| carpet_laying | `boolean` | |
-| timber_laying | `boolean` | |
-| vinyl_or_linoleum_laying | `boolean` | |
-| repair_patch | `boolean` | |
-| flooring_other | `boolean` | |
+| size_small | `boolean` ||
+| size_medium | `boolean` ||
+| size_large | `boolean` ||
+| tree_option | `string` ||
