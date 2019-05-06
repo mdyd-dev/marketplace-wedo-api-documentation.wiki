@@ -548,3 +548,31 @@ Fields that are present only for particular services eg. handyperson, building
 | box | `integer` ||
 | large_item | `integer` ||
 | x_large_item | `integer` ||
+
+### painting
+| Field name  | Type | Description |
+| --- | --- | --- |
+| interior_existing_paint_condition | `string` ||
+| exterior_joinery | `boolean` ||
+| exterior_small_house | `boolean` ||
+| exterior_medium_house | `boolean` ||
+| exterior_large_house | `boolean` ||
+| exterior_single_level | `boolean` ||
+| exterior_double_level | `boolean` ||
+| exterior_multiple_level | `boolean` ||
+| exterior_existing_paint_condition | `string` ||
+| fence_average_height | `float` ||
+| fence_length | `integer` ||
+| fence_sides | `string` ||
+| fence_type_wood | `boolean` ||
+| fence_type_double_level | `boolean` ||
+| fence_type_metal | `boolean` ||
+| fence_type_other | `boolean` ||
+| fence_existing_paint_condition | `string` ||
+| roof_small_house | `boolean` ||
+| roof_medium_house | `boolean` ||
+| roof_large_house | `boolean` ||
+| roof_type_iron | `boolean` ||
+| roof_type_concrete | `boolean` ||
+| roof_type_metal | `boolean` ||
+| roof_type_other | `boolean` ||
