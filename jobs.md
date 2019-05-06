@@ -386,3 +386,4 @@ Fields that are present only for particular services eg. handyperson, building
 | arborist_insect_control | `boolean` ||
 | arborist_minor_grass | `boolean` ||
 | arborist_other | `boolean` ||
+| arborist_trees | array of `arborist_tree` ||
