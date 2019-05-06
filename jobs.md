@@ -395,3 +395,11 @@ Fields that are present only for particular services eg. handyperson, building
 | size_medium | `boolean` ||
 | size_large | `boolean` ||
 | tree_option | `string` ||
+
+### gibplastering
+| Field name  | Type | Description |
+| --- | --- | --- |
+| gib_stopping_plastering | `boolean` ||
+| gib_board_supply_fix | `boolean` ||
+| repair_patch | `boolean` ||
+| gibplastering_other | `boolean` ||
