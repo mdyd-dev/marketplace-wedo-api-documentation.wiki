@@ -15,6 +15,10 @@
   * [carwashing](#carwashing)
   * [cleaning](#cleaning)
   * [concreting](#concreting)
+  * [electrical](#electrical)
+  * [flooring](#flooring)
+  * [gardening](#gardening)
+  * [gibplastering](#gibplastering)
 
 
 ***
