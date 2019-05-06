@@ -497,3 +497,31 @@ Fields that are present only for particular services eg. handyperson, building
 | irrigation_watering | `boolean` ||
 | lighting | `boolean` ||
 | landscaping_other | `boolean` ||
+
+### locksmith
+| Field name  | Type | Description |
+| --- | --- | --- |
+| unlock_car_excl_key_replacement | `boolean` ||
+| unlock_car_incl_key_replacement | `boolean` ||
+| replace_repair_car_lock | `integer` ||
+| re_key_all_locks_to_single_key | `boolean` ||
+| unlock_door_excl_key_replacement | `boolean` ||
+| unlock_door_incl_key_replacement | `boolean` ||
+| replace_repair_door_lock_non_digital | `integer` ||
+| replace_repair_door_lock_digital | `integer` ||
+| rekey_locks_to_single_key | `integer` ||
+| unlock_cabinet_or_similar | `boolean` ||
+| replace_repair_window_lock_latch | `integer` ||
+| standard_alarm_systems | `integer` ||
+| wireless_video_and_home_automation | `integer` ||
+| repair_service_home_security_system | `boolean` ||
+| install_standard_home_security_alarm | `boolean` ||
+| install_video_automation_home_security_alarm | `boolean` ||
+| door_window_sensors | `integer` ||
+| camera_still_image | `integer` ||
+| video_camera_internal | `integer` ||
+| video_camera_external | `integer` ||
+| other_sensors | `integer` ||
+| digital_door_lock | `integer` ||
+| digital_gate_lock_and_camera | `integer` ||
+| urgent_service | `boolean` ||
