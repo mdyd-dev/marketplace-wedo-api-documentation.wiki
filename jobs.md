@@ -22,7 +22,13 @@
   * [handyperson](#handyperson)
   * [housewashing](#housewashing)
   * [interiordesign](#interiordesign)
-
+  * [locksmith](#locksmith)
+  * [moving](#moving)
+  * [painting](#painting)
+  * [plumbing_urgent](#plumbing_urgent)
+  * [plumbing](#plumbing)
+  * [roofing](#roofing)
+  * [tiling](#tiling)
 
 ***
 
