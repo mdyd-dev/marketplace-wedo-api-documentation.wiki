@@ -11,6 +11,11 @@
   * [architectdrafting](#architectdrafting)
   * [bricklaying](#bricklaying)
   * [building](#building)
+  * [carpetcleaning](#carpetcleaning)
+  * [carwashing](#carwashing)
+  * [cleaning](#cleaning)
+  * [concreting](#concreting)
+
 
 ***
 
