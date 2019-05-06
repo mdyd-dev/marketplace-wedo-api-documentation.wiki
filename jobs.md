@@ -388,7 +388,7 @@ Fields that are present only for particular services eg. handyperson, building
 | arborist_other | `boolean` ||
 | arborist_trees | array of [`arborist_tree`](#gardening-arborits_tree) ||
 
-### gardening arborits_tree
+### gardening `arborits_tree`
 | Field name  | Type | Description |
 | --- | --- | --- |
 | size_small | `boolean` ||
