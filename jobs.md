@@ -483,3 +483,17 @@ Fields that are present only for particular services eg. handyperson, building
 | mobile_other_physical_damage | `boolean` ||
 | mobile_device_type | `text` ||
 | urgent_service | `boolean` ||
+
+### landscaping
+| Field name  | Type | Description |
+| --- | --- | --- |
+| landscape_design | `boolean` ||
+| paving_paths_concrete | `boolean` ||
+| decks_fencing | `boolean` ||
+| garden_bays | `boolean` ||
+| water_features | `boolean` ||
+| planting | `boolean` ||
+| turf_grass | `boolean` ||
+| irrigation_watering | `boolean` ||
+| lighting | `boolean` ||
+| landscaping_other | `boolean` ||
