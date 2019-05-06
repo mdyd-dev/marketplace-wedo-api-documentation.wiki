@@ -4,4 +4,4 @@
 
 * [user](/mdyd-dev/marketplace-wedo/wiki/user) (autentication, authorization, logout)
 * [jobs](/mdyd-dev/marketplace-wedo/wiki/jobs)
-  * matched-providers
+  * [matched-providers](/mdyd-dev/marketplace-wedo/wiki/matched-providers)
