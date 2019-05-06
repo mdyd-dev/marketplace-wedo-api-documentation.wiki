@@ -525,3 +525,26 @@ Fields that are present only for particular services eg. handyperson, building
 | digital_door_lock | `integer` ||
 | digital_gate_lock_and_camera | `integer` ||
 | urgent_service | `boolean` ||
+
+### moving
+| Field name  | Type | Description |
+| --- | --- | --- |
+| moving_distance | `integer` ||
+| moving_to_location | `address` ||
+| room | `integer` ||
+| pool | `boolean` ||
+| piano | `boolean` ||
+| oversized_item | `integer` ||
+| major_storage | `integer` ||
+| major_pack_and_box | `boolean` ||
+| major_unpack_and_setup | `boolean` ||
+| major_packing_material | `boolean` ||
+| major_insurance | `boolean` ||
+| minor_storage | `integer` ||
+| minor_pack_and_box | `boolean` ||
+| minor_unpack_and_setup | `boolean` ||
+| minor_packing_material | `boolean` ||
+| minor_insurance | `boolean` ||
+| box | `integer` ||
+| large_item | `integer` ||
+| x_large_item | `integer` ||
