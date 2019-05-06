@@ -387,3 +387,12 @@ Fields that are present only for particular services eg. handyperson, building
 | arborist_minor_grass | `boolean` ||
 | arborist_other | `boolean` ||
 | arborist_trees | array of `arborist_tree` ||
+
+### gardening arborits_tree
+| Field name  | Type | Description |
+| --- | --- | --- |
+| carpet_laying | `boolean` | |
+| timber_laying | `boolean` | |
+| vinyl_or_linoleum_laying | `boolean` | |
+| repair_patch | `boolean` | |
+| flooring_other | `boolean` | |
