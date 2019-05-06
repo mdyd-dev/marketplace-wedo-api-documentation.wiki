@@ -19,6 +19,9 @@
   * [flooring](#flooring)
   * [gardening](#gardening)
   * [gibplastering](#gibplastering)
+  * [handyperson](#handyperson)
+  * [housewashing](#housewashing)
+  * [interiordesign](#interiordesign)
 
 
 ***
