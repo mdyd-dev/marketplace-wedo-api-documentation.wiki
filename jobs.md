@@ -553,6 +553,7 @@ Fields that are present only for particular services eg. handyperson, building
 | Field name  | Type | Description |
 | --- | --- | --- |
 | interior_existing_paint_condition | `string` ||
+| rooms_to_paint | atrray of `room_to_paint` ||
 | exterior_joinery | `boolean` ||
 | exterior_small_house | `boolean` ||
 | exterior_medium_house | `boolean` ||
@@ -576,6 +577,17 @@ Fields that are present only for particular services eg. handyperson, building
 | roof_type_concrete | `boolean` ||
 | roof_type_metal | `boolean` ||
 | roof_type_other | `boolean` ||
+
+### painting `room_to_paint`
+| Field name  | Type | Description |
+| --- | --- | --- |
+| size_small | `boolean` ||
+| size_medium | `boolean` ||
+| size_large | `boolean` ||
+| joinery_need_paiting | `boolean` ||
+| unpainted | `boolean` ||
+| painted_good_condition | `boolean` ||
+| painted_poor_condition | `boolean` ||
 
 ### plumbing
 | Field name  | Type | Description |
