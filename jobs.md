@@ -421,3 +421,17 @@ Fields that are present only for particular services eg. handyperson, building
 | handyperson_shelving | `integer` ||
 | handyperson_picture_hanging | `integer` ||
 | handyperson_fit_doors | `integer` ||
+
+### housewashing
+| Field name  | Type | Description |
+| --- | --- | --- |
+| house_size_small | `boolean` ||
+| house_size_medium | `boolean` ||
+| house_size_large | `boolean` ||
+| house_size_xlarge | `boolean` ||
+| exterior_walls | `boolean` ||
+| gutter | `boolean` ||
+| roof | `boolean` ||
+| diveway_path_washing | `integer` ||
+| deck_washing | `integer` ||
+| fence_washing | `integer` ||
