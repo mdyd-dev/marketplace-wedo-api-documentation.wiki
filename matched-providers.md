@@ -16,3 +16,15 @@ The schema defines all the fields that exist for a `matched-provider` object.
 | isInterested  | `boolean`  | describes when provider is interested (when bought a lead) |
 
 ***
+
+## List matched providers
+Retrieve 5 best `matched providers` for `job` described by ID
+
+### Definition
+
+**GET /api/v1/jobs/<id>/matched-providers**
+
+### Example Request
+`$ curl https://wedo.co.nz/api/v1/jobs/123/matched-providers
+
+***
