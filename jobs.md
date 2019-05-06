@@ -435,3 +435,13 @@ Fields that are present only for particular services eg. handyperson, building
 | diveway_path_washing | `integer` ||
 | deck_washing | `integer` ||
 | fence_washing | `integer` ||
+
+### interiordesign
+| Field name  | Type | Description |
+| --- | --- | --- |
+| accessories_art_lighting | `boolean` ||
+| colour_palette | `boolean` ||
+| furniture_and_fittings | `boolean` ||
+| window_treatments | `boolean` ||
+| layout_and_floor_plans | `boolean` ||
+| interiordesign_other | `boolean` ||
