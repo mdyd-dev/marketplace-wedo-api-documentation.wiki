@@ -22,7 +22,7 @@ Retrieve 5 best `matched providers` for `job` described by ID
 
 ### Definition
 
-**GET /api/v1/jobs/<id>/matched-providers**
+**GET /api/v1/jobs/\<id\>/matched-providers**
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/jobs/123/matched-providers
