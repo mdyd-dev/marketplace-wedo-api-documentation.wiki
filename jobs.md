@@ -445,3 +445,41 @@ Fields that are present only for particular services eg. handyperson, building
 | window_treatments | `boolean` ||
 | layout_and_floor_plans | `boolean` ||
 | interiordesign_other | `boolean` ||
+
+### ithelp
+| Field name  | Type | Description |
+| --- | --- | --- |
+| win_new_computer_setup | `boolean` ||
+| win_test_diagnose_repair | `boolean` ||
+| win_upgrade_storage_performance | `boolean` ||
+| win_virus_removal | `boolean` ||
+| win_setup_data_back_storage | `boolean` ||
+| win_data_recovery | `boolean` ||
+| win_disc_clean_up_performance_refresh | `boolean` ||
+| win_email_or_other_software_setup_and_training | `boolean` ||
+| win_printer_setup | `boolean` ||
+| win_training_general_phone_based_support | `boolean` ||
+| win_training_general_in_home_visit_support | `boolean` ||
+| mac_new_computer_setup | `boolean` ||
+| mac_test_diagnose_repair | `boolean` ||
+| mac_upgrade_storage_performance | `boolean` ||
+| mac_virus_removal | `boolean` ||
+| mac_setup_data_back_storage | `boolean` ||
+| mac_data_recovery | `boolean` ||
+| mac_disc_clean_up_performance_refresh | `boolean` ||
+| mac_email_or_other_software_setup_and_training | `boolean` ||
+| mac_printer_setup | `boolean` ||
+| mac_training_general_phone_based_support | `boolean` ||
+| mac_training_general_in_home_visit_support | `boolean` ||
+| wifi_optimise_existing_wifi_speed_range | `boolean` ||
+| wifi_setup_new_internet_connection_and_wifi | `boolean` ||
+| wifi_spark_wireless_broadband_installation | `boolean` ||
+| tv_setup_tv_and_related_devices | `boolean` ||
+| tv_setup_google_home_or_amazon_alexa | `boolean` ||
+| tv_setup_tv_streaming_services_or_devices | `boolean` ||
+| tv_other_home_automation_help | `boolean` ||
+| mobile_screen_repair | `boolean` ||
+| mobile_unlock_device | `boolean` ||
+| mobile_other_physical_damage | `boolean` ||
+| mobile_device_type | `text` ||
+| urgent_service | `boolean` ||
