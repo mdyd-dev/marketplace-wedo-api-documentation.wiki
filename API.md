@@ -5,4 +5,5 @@
 * [user](/mdyd-dev/marketplace-wedo/wiki/user) (autentication, authorization, logout)
 * [jobs](/mdyd-dev/marketplace-wedo/wiki/jobs)
   * [matched-providers](/mdyd-dev/marketplace-wedo/wiki/matched-providers)
+* [payments](/mdyd-dev/marketplace-wedo/wiki/payments)
 * [file-upload](/mdyd-dev/marketplace-wedo/wiki/file-upload)
