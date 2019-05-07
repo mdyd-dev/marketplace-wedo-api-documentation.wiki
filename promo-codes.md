@@ -15,8 +15,8 @@ The schema defines all the fields that exist for a `promo-code` object.
 
 ***
 
-## List matched providers
-Retrieve 5 best `matched providers` for `job` described by ID
+## Get promo code info
+Retrieve promo code info, is it valid or expired, etc.
 
 ### Definition
 
