@@ -193,7 +193,14 @@ Fields that are present only for particular services eg. handyperson, building
 | --- | --- | --- |
 | decking_width | `float` |  |
 | decking_length | `float` |  |
-| decking_type | `string` |  |
+| decking_type | `string` | allowed values: 
+    "decking-type-1": "Pine",
+    "decking-type-2": "Kwilla",
+    "decking-type-3": "Vitex",
+    "decking-type-4": "Other Hardwood",
+    "decking-type-5": "Composit/engineered",
+    "decking-type-6": "Dont know, no preference"
+  |
 | decking_state | `string` |  |
 | decking_conditions | `boolean` |  |
 | retaining_length | `float` |  |
