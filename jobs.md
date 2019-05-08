@@ -193,7 +193,7 @@ Fields that are present only for particular services eg. handyperson, building
 | --- | --- | --- |
 | decking_width | `float` |  |
 | decking_length | `float` |  |
-| decking_type | `string` | allowed values: |
+| decking_type | `string` | allowed values: `decking-type-1 | decking-type-2 | decking-type-3 | decking-type-4 | decking-type-5 | decking-type-6` |
 | decking_state | `string` |  |
 | decking_conditions | `boolean` |  |
 | retaining_length | `float` |  |
