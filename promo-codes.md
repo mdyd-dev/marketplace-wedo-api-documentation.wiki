@@ -9,9 +9,21 @@ The schema defines all the fields that exist for a `promo-code` object.
 | Field name  | Type | Description |
 | --- | --- | --- |
 | id | `string` | |
-| promo_code  | `object`  | |
 | errors  | `object`  | |
-| only_with_top_up  | `boolean` | |
+| already_used_count | integer | |
+| bonus_credits_cents | integer | |
+| bonus_credits_percent | `integer` \| `null` | |
+| code | string | |
+| expires_at | `date` \| `null`  | |
+| for_users | `boolean` | |
+| free_leads | `integer` | |
+| free_leads_expiration_days | `integer` | |
+| is_active | `boolean` | |
+| only_with_top_up | `boolean` | |
+| unlimited_use | `boolean` | |
+| use_limit | `integer` \| `null` | |
+| use_limit_per_user | `integer` \| `null` | |
+| user_id | `integer` \| `null` | |
 
 ***
 
