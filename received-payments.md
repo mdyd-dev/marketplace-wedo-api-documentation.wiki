@@ -11,7 +11,7 @@ The schema defines all the fields that exist for a `received-payment` object.
 | id | `integer` |  |
 | arrived_at | `datetime` |  |
 | amount | `integer`  | in cents |
-| payments | array of `[payment-request](/mdyd-dev/marketplace-wedo/wiki/payment-requests#schema)`  | |
+| payments | array of [`payment-request`](/mdyd-dev/marketplace-wedo/wiki/payment-requests#schema) | |
 
 ***
 
