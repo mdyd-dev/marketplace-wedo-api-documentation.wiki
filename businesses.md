@@ -21,7 +21,7 @@ The schema defines all the fields that exist for a `business` object.
 | services  | array of  `service`  | |
 | showcase | array of `files` | _provide file type format_ |
 
-####  `credentail` type
+####  `credential` type
 | Field name  | Type | Description |
 | --- | --- | --- |
 | id | `string` | |
