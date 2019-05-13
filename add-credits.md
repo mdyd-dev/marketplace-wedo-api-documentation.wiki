@@ -14,7 +14,7 @@ The schema defines all the fields that exist for a `promo-code` object.
 ***
 
 ## Set payment
-Add credits to provider account.
+Add credits to provider account with given amount. Payments are from user default credit card.
 
 ### Definition
 
