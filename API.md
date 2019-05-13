@@ -7,7 +7,7 @@
   * [matched-providers](/mdyd-dev/marketplace-wedo/wiki/matched-providers)
 * payments
   * [add-credits](/mdyd-dev/marketplace-wedo/wiki/add-credits)
-  * set-auto-top-up
+  * [auto-top-up](/mdyd-dev/marketplace-wedo/wiki/auto-top-up)
   * purchase-history
 * payment-requests
 * [promo-codes](/mdyd-dev/marketplace-wedo/wiki/promo-codes)
