@@ -1,6 +1,6 @@
 ## Topics
 * [Schema](#schema)
-* [Set auto top up state](#set-auto-top-up)
+* [Set auto top up](#set-auto-top-up)
 
 ***
 ## Schema
@@ -8,12 +8,13 @@ The schema defines all the fields that exist for a `auto-top-up` object.
 
 | Field name  | Type | Description |
 | --- | --- | --- |
-| amount | `integer` | in cents; `0` = off |
+| state | `boolean` |  |
+| amount | `integer` | in cents |
 
 ***
 
-## Set auto top up state
-Set if there is auto **top up** or not.
+## Set auto top up
+Set if there is auto **top up** active with given amount or not.
 
 ### Definition
 
