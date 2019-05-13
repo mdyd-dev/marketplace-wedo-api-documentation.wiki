@@ -103,7 +103,7 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 ### Example request
 
-`$ curl -X POST https://wedo.co.nz/api/v1/jobs/<id>`
+`$ curl -X POST https://wedo.co.nz/api/v1/jobs`
 
 ***
 
