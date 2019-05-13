@@ -6,7 +6,7 @@
 
 ***
 ## Schema
-The schema defines all the fields that exist for a `top-up` object.
+The schema defines all the fields that exist for a `payment-request` object.
 
 | Field name  | Type | Description |
 | --- | --- | --- |
