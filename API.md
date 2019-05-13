@@ -9,7 +9,7 @@
   * [add-credits](/mdyd-dev/marketplace-wedo/wiki/add-credits)
   * [auto-top-up](/mdyd-dev/marketplace-wedo/wiki/auto-top-up)
   * purchase-history
-    * top-ups
+    * [top-ups](/mdyd-dev/marketplace-wedo/wiki/top-ups)
     * leads
 * payment-requests
 * [promo-codes](/mdyd-dev/marketplace-wedo/wiki/promo-codes)
