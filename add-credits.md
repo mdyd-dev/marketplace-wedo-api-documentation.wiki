@@ -1,6 +1,6 @@
 ## Topics
 * [Schema](#schema)
-* [Get promo code info](#get-promo-code-info)
+* [Set payment](#get-promo-code-info)
 
 ***
 ## Schema
@@ -13,12 +13,12 @@ The schema defines all the fields that exist for a `promo-code` object.
 
 ***
 
-## Set payment (add credits
-Retrieve promo code info, is it valid or expired, etc.
+## Set payment
+Add credits to provider account.
 
 ### Definition
 
-**POST /api/v1/add-credits/**
+**POST /api/v1/add-credits**
 
 ### Example Request
 `$ curl POST https://wedo.co.nz/api/v1/add-credit
