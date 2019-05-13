@@ -5,8 +5,8 @@
 * [user](/mdyd-dev/marketplace-wedo/wiki/user) (autentication, authorization, logout)
 * [jobs](/mdyd-dev/marketplace-wedo/wiki/jobs)
   * [matched-providers](/mdyd-dev/marketplace-wedo/wiki/matched-providers)
-* [payments](/mdyd-dev/marketplace-wedo/wiki/payments)
-  * add-credit
+* payments
+  * [add-credit](/mdyd-dev/marketplace-wedo/wiki/add-credit)
   * set-auto-top-up
   * purchase-history
 * payment-requests
