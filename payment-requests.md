@@ -14,8 +14,8 @@ The schema defines all the fields that exist for a `payment-request` object.
 | amount | `integer`  | in cents |
 | comment | `text`  | |
 | type | `string` | `onplatform`\| `offplatform` |
-| job_id | `string` \| `null` | Mandatory for `onplatform` type |
-| mobile_number | `string` \| `null` | NZ mobile number. Mandatory for `offplatform` type |
+| job_id | `string` \| `null` |  |
+| mobile_number | `string` \| `null` | NZ mobile number. |
 | invoice_number | `string` \| `null` | |
 | attachment_url | `string` \| `null` | |
 | created_at | `datetime` |  |
@@ -49,9 +49,9 @@ Add and sent payment request to user (seeker).
 | Name  | Description |
 | --- | --- | 
 | amount | in cents |
-| job_id | |
-| mobile_number | |
-| type | `onplatform`  |
+| job_id | Mandatory for `onplatform` type |
+| mobile_number | Mandatory for `offplatform` type |
+| type | default: `onplatform`  |
 | comment | text |
 | attachement_url |  |
 
