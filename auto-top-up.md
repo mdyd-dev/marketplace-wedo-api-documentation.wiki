@@ -1,14 +1,14 @@
 ## Topics
 * [Schema](#schema)
-* [Set auto top up state](#get-promo-code-info)
+* [Set auto top up state](#set-auto-top-up)
 
 ***
 ## Schema
-The schema defines all the fields that exist for a `promo-code` object.
+The schema defines all the fields that exist for a `auto-top-up` object.
 
 | Field name  | Type | Description |
 | --- | --- | --- |
-| state | `boolean` |  |
+| amount | `integer` | in cents; `0` = off |
 
 ***
 
