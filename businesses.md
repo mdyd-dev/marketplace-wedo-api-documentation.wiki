@@ -33,7 +33,7 @@ The schema defines all the fields that exist for a `business` object.
 | --- | --- | --- |
 | id | `string` | |
 | name  | `string`  | |
-| subservice  | array of `service` | |
+| subservices | array of `service` | |
 
 ***
 
