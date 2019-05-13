@@ -1,1 +1,74 @@
-#
+## Topics
+* [Schema](#schema)
+* [List businesses](#list-businesses)
+* [Retrieve a Business](#retrieve-a-business)
+
+***
+
+## Schema
+The schema defines all the fields that exist for a `business` object.
+
+| Field name  | Type | Description |
+| --- | --- | --- |
+| id | `string` | |
+| avatar  | `string`  | |
+| name  | `string`  | |
+| description  | `string`  | |
+| location  | `string`  | full address as `string` |
+| phone_number  | `string`  | |
+| email  | `string`  |  |
+| credentials  | array of `credential`  | |
+| services  | array of  `service`  | |
+| showcase | array of `files` | _provide file type format_ |
+
+####  `credentail` type
+| Field name  | Type | Description |
+| --- | --- | --- |
+| id | `string` | |
+| name  | `string`  | |
+| attachment_url  | `string` | |
+
+####  `service` type
+| Field name  | Type | Description |
+| --- | --- | --- |
+| id | `string` | |
+| name  | `string`  | |
+| subservice  | array of `service` | |
+
+***
+
+## List businesses
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| page | Current page of the collection. Default: `1` |
+| per_page | Maximum number of items to be returned in result set. Default: `20` |
+| search | Limit results to those matching a string. |
+| order | Order sort attribute ascending or descending. `desc` or `asc`. Default: `desc` |
+| orderby | Sort collection by object attribute. Default: `created_at`. One of: _provide proper fields_ |
+
+### Definition
+
+**GET /api/v1/businesses**
+
+### Example Request
+`$ curl https://wedo.co.nz/api/v1/businesses?page=3&per_page=25`
+
+***
+
+
+## Retrieve a Business
+
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| id | Unique id for the business |
+
+### Definition
+
+**GET /api/v1/businesses/\<id\>**
+
+### Example Request
+`$ curl https://wedo.co.nz/api/v1/businesses/<id>`
+
+***
