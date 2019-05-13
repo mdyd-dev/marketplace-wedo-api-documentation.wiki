@@ -22,6 +22,14 @@ The schema defines all the fields that exist for a `top-up` object.
 ## Get top ups list
 Get list of purchased top ups.
 
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| page | Current page of the collection. Default: `1` |
+| per_page | Maximum number of items to be returned in result set. Default: `20` |
+| order | Order sort attribute ascending or descending. `desc` or `asc`. Default: `desc` |
+| orderby | Sort collection by object attribute. Default: `created_at`. One of: _provide proper fields_ |
+
 ### Definition
 
 **GET /api/v1/top-ups**
