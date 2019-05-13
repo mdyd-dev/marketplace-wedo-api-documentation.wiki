@@ -16,6 +16,7 @@ The schema defines all the fields that exist for a `payment-request` object.
 | type | `string` | `onplatform` \| `offplatform` |
 | job_id | `string` \| `null` |  |
 | mobile_number | `string` \| `null` | NZ mobile number. |
+| payer_first_name | `string` \| `null` |  |
 | invoice_number | `string` \| `null` | |
 | attachment_url | `string` \| `null` | |
 | created_at | `datetime` |  |
