@@ -21,5 +21,5 @@ Add credits to provider account.
 **POST /api/v1/add-credits**
 
 ### Example Request
-`$ curl POST https://wedo.co.nz/api/v1/add-credit
+`$ curl -X POST https://wedo.co.nz/api/v1/add-credit`
 ***
