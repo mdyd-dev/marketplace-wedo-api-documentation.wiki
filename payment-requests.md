@@ -13,7 +13,7 @@ The schema defines all the fields that exist for a `payment-request` object.
 | id | `integer` |  |
 | amount | `integer`  | in cents |
 | comment | `text`  | |
-| type | `string` | `onplatform`\| `offplatform` |
+| type | `string` | `onplatform` \| `offplatform` |
 | job_id | `string` \| `null` |  |
 | mobile_number | `string` \| `null` | NZ mobile number. |
 | invoice_number | `string` \| `null` | |
