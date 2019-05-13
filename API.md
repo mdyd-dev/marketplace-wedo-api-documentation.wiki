@@ -11,7 +11,8 @@
 * Purchase History:
   * [top-ups](/mdyd-dev/marketplace-wedo/wiki/top-ups)
   * [leads](/mdyd-dev/marketplace-wedo/wiki/leads)
-* payment-requests
+* [payment-requests](/mdyd-dev/marketplace-wedo/wiki/payment-requests)
+* [received-payments](/mdyd-dev/marketplace-wedo/wiki/received-payments)
 * [promo-codes](/mdyd-dev/marketplace-wedo/wiki/promo-codes)
 * [file-upload](/mdyd-dev/marketplace-wedo/wiki/file-upload)
 
