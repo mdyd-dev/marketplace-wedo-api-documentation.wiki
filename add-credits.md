@@ -1,6 +1,6 @@
 ## Topics
 * [Schema](#schema)
-* [Set payment](#get-promo-code-info)
+* [Set payment](#set-payment)
 
 ***
 ## Schema
