@@ -14,5 +14,6 @@
 * [payment-requests](/mdyd-dev/marketplace-wedo/wiki/payment-requests)
 * [received-payments](/mdyd-dev/marketplace-wedo/wiki/received-payments)
 * [promo-codes](/mdyd-dev/marketplace-wedo/wiki/promo-codes)
+* [businesses](/mdyd-dev/marketplace-wedo/wiki/businesses)
 * [file-upload](/mdyd-dev/marketplace-wedo/wiki/file-upload)
 
