@@ -14,7 +14,7 @@ The schema defines all the fields that exist for a `top-up` object.
 | bonus_free_leads_count | `integer` \| `null` | |
 | created_at | `datetime` |  |
 | payment_id | `string` \| `null` |  |
-| promo_code | `object` \| `null`  | promo code used with this top up (if present) |
+| promo_code | `object` \| `null`  | [promo code](/mdyd-dev/marketplace-wedo/wiki/promo-codes) used with this top up (if present) |
 | invoice_url | `string` \| `null`  |  |
 
 ***
