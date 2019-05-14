@@ -15,6 +15,7 @@ The schema defines all the fields that exist for a `matched-provider` object.
 | quote  | [`quote`](/mdyd-dev/marketplace-wedo/wiki/quote)  | quote object |
 | isInterested  | `boolean`  | describes when provider is interested (when bought a lead) |
 | rate  | `float`  | |
+| ratings  | `iteger`  | shows how many ratings has been set |
 
 ***
 
