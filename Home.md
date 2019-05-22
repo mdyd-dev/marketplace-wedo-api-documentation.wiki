@@ -1,4 +1,18 @@
-# ToC
+## API reference for WeDo
 
-* [Adding new service](/mdyd-dev/marketplace-wedo/wiki/Adding-new-service)
-* [WeDo API](/mdyd-dev/marketplace-wedo/wiki/API)
+### Main sections
+
+* [user](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user) (autentication, authorization, logout)
+* [jobs](/mdyd-dev/marketplace-wedo-api-documentation/wiki/jobs)
+  * [matched-providers](/mdyd-dev/marketplace-wedo-api-documentation/wiki/matched-providers)
+* Payments:
+  * [add-credits](/mdyd-dev/marketplace-wedo-api-documentation/wiki/add-credits)
+  * [auto-top-up](/mdyd-dev/marketplace-wedo-api-documentation/wiki/auto-top-up)
+* Purchase History:
+  * [top-ups](/mdyd-dev/marketplace-wedo-api-documentation/wiki/top-ups)
+  * [leads](/mdyd-dev/marketplace-wedo-api-documentation/wiki/leads)
+* [payment-requests](/mdyd-dev/marketplace-wedo-api-documentation/wiki/payment-requests)
+* [received-payments](/mdyd-dev/marketplace-wedo-api-documentation/wiki/received-payments)
+* [promo-codes](/mdyd-dev/marketplace-wedo-api-documentation/wiki/promo-codes)
+* [businesses](/mdyd-dev/marketplace-wedo-api-documentation/wiki/businesses)
+* [file-upload](/mdyd-dev/marketplace-wedo-api-documentation/wiki/file-upload)
