@@ -13,10 +13,10 @@ The schema defines all the fields that exist for a `matched-provider` object.
 | business_name  | `string`  | |
 | location  | [`address`](/mdyd-dev/marketplace-wedo/wiki/address)  | address object |
 | quote  | [`quote`](/mdyd-dev/marketplace-wedo/wiki/quote)  | quote object |
-| isInterested  | `boolean`  | describes when provider is interested (when bought a lead) |
-| hasSeenJob  | `boolean`  | describes when provider has seen (displayed it) |
+| is_interested  | `boolean`  | describes when provider is interested (when bought a lead) |
+| has_seen_job  | `boolean`  | describes when provider has seen (displayed it) |
 | rate  | `float`  | |
-| ratings  | `iteger`  | shows how many ratings has been set |
+| ratings  | `integer`  | shows how many ratings has been set |
 
 ***
 
