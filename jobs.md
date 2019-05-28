@@ -274,7 +274,7 @@ Fields that are present only for particular services eg. handyperson, building
 ### cleaning
 | Field name  | Type | Description |
 | --- | --- | --- |
-| frequency_string | `string` |  |
+| frequency_string | `string` | for example: `cleaning-frequency-0-day` [see all allowed values](#cleaning-frequency_string-allowed-values) |
 | frequency_repeat_every | `integer` |  |
 | frequency_repeat_unit | `string` |  |
 | house_size_small | `boolean` |  |
@@ -290,6 +290,14 @@ Fields that are present only for particular services eg. handyperson, building
 | oven | `boolean` |  |
 | walls_and_skirtings | `boolean` |  |
 | garage | `boolean` |  |
+
+#### cleaning `frequency_string` allowed values
+| Value  | Description |
+| --- | --- | 
+| cleaning-frequency-0-day | One off |
+| cleaning-frequency-1-week | Every week |
+| cleaning-frequency-2-week | Every fortnight |
+| cleaning-frequency-3-week | Every 3 weeks |
 
 ### concreting
 | Field name  | Type | Description |
