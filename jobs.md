@@ -276,7 +276,7 @@ Fields that are present only for particular services eg. handyperson, building
 | --- | --- | --- |
 | frequency_string | `string` | for example: `cleaning-frequency-0-day` [see all allowed values](#cleaning-frequency_string-allowed-values) |
 | frequency_repeat_every | `integer` |  |
-| frequency_repeat_unit | `string` |  |
+| frequency_repeat_unit | `string` | just empty string - not used |
 | house_size_small | `boolean` |  |
 | house_size_medium | `boolean` |  |
 | house_size_large | `boolean` |  |
