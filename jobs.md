@@ -194,7 +194,7 @@ Fields that are present only for particular services eg. handyperson, building
 | decking_width | `float` |  |
 | decking_length | `float` |  |
 | decking_type | `string` | for example: `decking-type-1` [see all allowed values](#building-decking_type-allowed-values) |
-| decking_state | `string` |  |
+| decking_state | `string` | for example: `decking-state-1` [see all allowed values](#building-decking_state-allowed-values) |
 | decking_conditions | `boolean` |  |
 | retaining_length | `float` |  |
 | retaining_height_opt_1 | `boolean` |  |
@@ -225,6 +225,12 @@ Fields that are present only for particular services eg. handyperson, building
 | decking-type-4 | Other Hardwood |
 | decking-type-5 | Composit/engineered |
 | decking-type-6 | Don't know no preference |
+
+#### building `decking_state` allowed values
+| Value  | Description |
+| --- | --- | 
+| decking-state-1 | New (Framing required) |
+| decking-state-2 | Existing (new decking boards only) |
 
 ### carpetcleaning
 | Field name  | Type | Description |
