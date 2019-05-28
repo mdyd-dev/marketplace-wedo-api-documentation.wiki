@@ -204,7 +204,7 @@ Fields that are present only for particular services eg. handyperson, building
 | brick_block_fireplaces | `boolean` |  |
 | fencing_length | `float` |  |
 | fencing_height | `float` |  |
-| fencing_finish | `string` |  |
+| fencing_finish | `string` | for example: `fencing-finish-1` [see all allowed values](#building-fencing_finish-allowed-values) |
 | fencing_gates_opt_1 | `boolean` |  |
 | fencing_gates_opt_2 | `boolean` |  |
 | fencing_gates_opt_3 | `boolean` |  |
@@ -231,6 +231,17 @@ Fields that are present only for particular services eg. handyperson, building
 | --- | --- | 
 | decking-state-1 | New (Framing required) |
 | decking-state-2 | Existing (new decking boards only) |
+
+
+#### building `fencing_finish` allowed values
+| Value  | Description |
+| --- | --- | 
+| fencing-finish-1 | Rough sawn pailings |
+| fencing-finish-2 | Smooth pailings |
+| fencing-finish-3 | Trellis |
+| fencing-finish-4 | Other |
+| fencing-finish-5 | Don`t know, no preference |
+| fencing-finish-6 | Metal |
 
 ### carpetcleaning
 | Field name  | Type | Description |
