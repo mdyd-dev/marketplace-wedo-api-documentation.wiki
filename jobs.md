@@ -401,9 +401,9 @@ Fields that are present only for particular services eg. handyperson, building
 | lawn_mowing_edging_clipped | `boolean` ||
 | lawn_mowing_clippings_removed | `boolean` ||
 | lawn_mowing_weed_spraying | `boolean` ||
-| lawn_mowing_frequency_string | `string` ||
-| lawn_mowing_frequency_repeat_every | `integer` ||
-| lawn_mowing_frequency_repeat_unit | `string` ||
+| lawn_mowing_frequency_string | `string` | for example: `lawn-moving-frequency-0-day` [see all allowed values](#gardening-lawn_mowing_frequency_string-allowed-values) |
+| lawn_mowing_frequency_repeat_every | `integer` | `null` - not used |
+| lawn_mowing_frequency_repeat_unit | `string` | empty string - not used |
 | hedge_trimming_height | `float` ||
 | hedge_trimming_length | `float` ||
 | hedge_trimming_sides | `string` ||
@@ -449,6 +449,14 @@ Fields that are present only for particular services eg. handyperson, building
 | size_medium | `boolean` ||
 | size_large | `boolean` ||
 | tree_option | `string` ||
+
+#### gardening `lawn_mowing_frequency_string` allowed values
+| Value  | Description |
+| --- | --- | 
+| lawn-moving-frequency-0-day | One off |
+| lawn-moving-frequency-1-week | Every week |
+| lawn-moving-frequency-2-week | Every fortnight |
+| lawn-moving-frequency-3-week | Every 3 weeks |
 
 ### gibplastering
 | Field name  | Type | Description |
