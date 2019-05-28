@@ -20,7 +20,7 @@ The schema defines all the fields that exist for a `matched-provider` object.
 ***
 
 ## List matched providers
-Retrieve 5 best `matched providers` for `job` described by ID
+Retrieve up to 25 best `matched providers` for `job` described by ID
 
 ### Definition
 
