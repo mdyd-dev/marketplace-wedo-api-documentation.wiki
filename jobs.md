@@ -406,8 +406,8 @@ Fields that are present only for particular services eg. handyperson, building
 | lawn_mowing_frequency_repeat_unit | `string` | empty string - not used |
 | hedge_trimming_height | `float` ||
 | hedge_trimming_length | `float` ||
-| hedge_trimming_sides | `string` ||
-| hedge_trimming_last_trimmed | `string` ||
+| hedge_trimming_sides | `string` | for example: `hedge-trimming-sides-1` [see all allowed values](#gardening-hedge_trimming_sides-allowed-values) |
+| hedge_trimming_last_trimmed | `string` | for example: `hedge-trimming-date-1` [see all allowed values](#gardening-hedge_trimming_last_trimmed-allowed-values) |
 | hedge_trimming_remove_greenwaste | `boolean` ||
 | hedge_trimming_non_standard_shaping | `boolean` ||
 | general_rose_prunning | `integer` ||
@@ -422,8 +422,8 @@ Fields that are present only for particular services eg. handyperson, building
 | lawn_laying_size_medium | `boolean` ||
 | lawn_laying_size_large | `boolean` ||
 | lawn_laying_size_x_large | `boolean` ||
-| lawn_laying_lawn_laid | `string` ||
-| lawn_laying_soil_condition | `string` ||
+| lawn_laying_lawn_laid | `string` | for example: `lawn-laying-way-1` [see all allowed values](#gardening-lawn_laying_lawn_laid-allowed-values) |
+| lawn_laying_soil_condition | `string` | for example: `lawn-laying-soil-1` [see all allowed values](#gardening-lawn_laying_soil_condition-allowed-values) |
 | lawn_repair_size_small | `boolean` ||
 | lawn_repair_size_medium | `boolean` ||
 | lawn_repair_size_large | `boolean` ||
@@ -448,7 +448,15 @@ Fields that are present only for particular services eg. handyperson, building
 | size_small | `boolean` ||
 | size_medium | `boolean` ||
 | size_large | `boolean` ||
-| tree_option | `string` ||
+| tree_option | `string` | for example: `remove-stump` [see all allowed values](#gardening-tree_option-allowed-values) |
+
+#### gardening `tree_option` allowed values
+| Value  | Description |
+| --- | --- | 
+| remove-stump | Remove stump |
+| reduce-tree | Reduce/prune the tree |
+| leave-stump | Remove the tree but leave the stump |
+| remove-all | Remove the tree and the stump |
 
 #### gardening `lawn_mowing_frequency_string` allowed values
 | Value  | Description |
@@ -457,6 +465,34 @@ Fields that are present only for particular services eg. handyperson, building
 | lawn-moving-frequency-1-week | Every week |
 | lawn-moving-frequency-2-week | Every fortnight |
 | lawn-moving-frequency-3-week | Every 3 weeks |
+
+#### gardening `hedge_trimming_sides` allowed values
+| Value  | Description |
+| --- | --- | 
+| hedge-trimming-sides-1 | One side only |
+| hedge-trimming-sides-2 | Both sides |
+
+#### gardening `hedge_trimming_last_trimmed` allowed values
+| Value  | Description |
+| --- | --- | 
+| hedge-trimming-date-1 | Within the last 6 months |
+| hedge-trimming-date-2 | Within the last 6–12 months |
+| hedge-trimming-date-3 | More than 12 months ago |
+
+#### gardening `lawn_laying_lawn_laid` allowed values
+| Value  | Description |
+| --- | --- | 
+| lawn-laying-way-1 | Seed/sown |
+| lawn-laying-way-2 | Hydro Sprayed seed |
+| lawn-laying-way-3 | Ready Lawn rolled |
+| lawn-laying-way-4 | I'm open to recommendations |
+
+#### gardening `lawn_laying_soil_condition` allowed values
+| Value  | Description |
+| --- | --- | 
+| lawn-laying-soil-1 | Current Level fine |
+| lawn-laying-soil-2 | Need some leveling |
+| lawn-laying-soil-3 | Needs significant levelling |
 
 ### gibplastering
 | Field name  | Type | Description |
@@ -614,8 +650,8 @@ Fields that are present only for particular services eg. handyperson, building
 ### painting
 | Field name  | Type | Description |
 | --- | --- | --- |
-| interior_existing_paint_condition | `string` ||
-| rooms_to_paint | atrray of `room_to_paint` ||
+| interior_existing_paint_condition | `string` | for example: `interior-1` [see all allowed values](#painting-interior_existing_paint_condition-allowed-values) |
+| rooms_to_paint | array of `room_to_paint` ||
 | exterior_joinery | `boolean` ||
 | exterior_small_house | `boolean` ||
 | exterior_medium_house | `boolean` ||
@@ -623,15 +659,15 @@ Fields that are present only for particular services eg. handyperson, building
 | exterior_single_level | `boolean` ||
 | exterior_double_level | `boolean` ||
 | exterior_multiple_level | `boolean` ||
-| exterior_existing_paint_condition | `string` ||
+| exterior_existing_paint_condition | `string` | for example: `exterior-1` [see all allowed values](#painting-exterior_existing_paint_condition-allowed-values) |
 | fence_average_height | `float` ||
 | fence_length | `integer` ||
-| fence_sides | `string` ||
+| fence_sides | `string` | for example: `fence-sides-1` [see all allowed values](#painting-fence_sides-allowed-values) |
 | fence_type_wood | `boolean` ||
 | fence_type_double_level | `boolean` ||
 | fence_type_metal | `boolean` ||
 | fence_type_other | `boolean` ||
-| fence_existing_paint_condition | `string` ||
+| fence_existing_paint_condition | `string` | for example: `fence-surface-1` [see all allowed values](#painting-fence_existing_paint_condition-allowed-values) |
 | roof_small_house | `boolean` ||
 | roof_medium_house | `boolean` ||
 | roof_large_house | `boolean` ||
@@ -650,6 +686,34 @@ Fields that are present only for particular services eg. handyperson, building
 | ceilings | `boolean` ||
 | trim | `boolean` ||
 | joinery | `boolean` ||
+
+#### painting `interior_existing_paint_condition` allowed values
+| Value  | Description |
+| --- | --- | 
+| interior-1 | New (unpainted) |
+| interior-2 | Existing paint (good condition) |
+| interior-3 | Existing paint (poor condition) |
+| interior-4 | Other (incl. wallpaper) |
+
+#### painting `exterior_existing_paint_condition` allowed values
+| Value  | Description |
+| --- | --- | 
+| exterior-1 | New (unpainted) |
+| exterior-2 | Existing paint (good condition) |
+| exterior-3 | Existing paint (poor condition) |
+
+#### painting `fence_sides` allowed values
+| Value  | Description |
+| --- | --- | 
+| fence-sides-1 | One side only |
+| fence-sides-2 | Both sides |
+
+#### painting `fence_existing_paint_condition` allowed values
+| Value  | Description |
+| --- | --- | 
+| fence-surface-1 | New (unpainted) |
+| fence-surface-2 | Existing paint (good condition) |
+| fence-surface-3 | Existing paint (poor condition) |
 
 ### plumbing
 | Field name  | Type | Description |
