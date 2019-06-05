@@ -44,6 +44,7 @@ The schema defines all the fields that exist for a `job` object.
 | description  | `text`  | |
 | status  | `string`  | _provide possible statuses_ |
 | created_at  | `datetime`  | |
+| closed_at  | `datetime`  | |
 | withdrawn_at  | `datetime`  | |
 | expired_at  | `datetime`  | |
 | date_time_preference  | `string`  | |
