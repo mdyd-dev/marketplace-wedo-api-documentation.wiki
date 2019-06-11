@@ -38,8 +38,10 @@ The schema defines all the fields that exist for a `job` object.
 | --- | --- | --- |
 | id | `string` | |
 | current_payment_request_id  | `string`  | |
-| service_category  | `string`  | |
-| service_subcategory  | `string`  | |
+| service_category  | `string`  | service category name, for example "Building" |
+| service_category_id  | `string`  | service category id  |
+| service_subcategory  | `string`  | service subcategory name, for example "Decking" |
+| service_subcategory_id  | `string`  | service subcategory id |
 | location  | `address`  | _provide address type format_ |
 | description  | `text`  | |
 | status  | `string`  | _provide possible statuses_ |
@@ -83,8 +85,8 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | Name  | Description |
 | --- | --- | 
 | current_payment_request_id  | |
-| service_category  | |
-| service_subcategory  | |
+| service_category_id  | |
+| service_subcategory_id  | |
 | location  | _provide address type format_ |
 | description  | |
 | status  | _provide possible statuses_ |
@@ -130,8 +132,8 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | --- | --- | 
 | id | Unique id for the job |
 | current_payment_request_id  | |
-| service_category  | |
-| service_subcategory  | |
+| service_category_id  | |
+| service_subcategory_id  | |
 | location  | _provide address type format_ |
 | description  | |
 | status  | _provide possible statuses_ |
@@ -142,7 +144,7 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | total_cost_estimate_from  | |
 | total_cost_estimate_to  | |
 
-Depending on `service_category` and `service_subcategory` there are available special fields by job service category: [Services special fields](#services-special-fields)
+Depending on `service_category_id` and `service_subcategory_id` there are available special fields by job service category: [Services special fields](#services-special-fields)
 
 ### Definition
 
@@ -150,7 +152,7 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 ### Example request
 
-`$ curl -X PUT https://wedo.co.nz/api/v1/jobs/<id> -d '{"service_category":"handyperson"}'`
+`$ curl -X PUT https://wedo.co.nz/api/v1/jobs/<id> -d '{"service_category_id":"handyperson"}'`
 
 ***
 
