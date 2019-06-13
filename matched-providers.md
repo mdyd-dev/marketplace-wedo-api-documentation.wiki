@@ -11,6 +11,8 @@ The schema defines all the fields that exist for a `matched-provider` object.
 | id | `string` | |
 | avatar_url  | `string`  | |
 | business_name  | `string`  | |
+| business_email  | `string`  | |
+| business_phone  | `string`  | |
 | location  | [`address`](/mdyd-dev/marketplace-wedo/wiki/address)  | address object |
 | distance  | `float`  | distance in km |
 | quote  | [`quote`](/mdyd-dev/marketplace-wedo/wiki/quote)  | quote object |
