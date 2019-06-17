@@ -7,5 +7,5 @@ The schema defines all the fields that exist for a `quote` object.
 | price_from  | `integer`  | |
 | price_to  | `integer`  | |
 | hourly_rate  | `integer`  | |
-
+| attachments  | `[file]`(/mdyd-dev/marketplace-wedo-api-documentation/wiki/file-upload)  | |
 ***
