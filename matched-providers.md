@@ -13,9 +13,9 @@ The schema defines all the fields that exist for a `matched-provider` object.
 | business_name  | `string`  | |
 | business_email  | `string`  | |
 | business_phone  | `string`  | |
-| location  | [`address`](/mdyd-dev/marketplace-wedo/wiki/address)  | address object |
+| location  | [`address`](/mdyd-dev/marketplace-wedo-api-documentation/wiki/address)  | address object |
 | distance  | `float`  | distance in km |
-| quote  | [`quote`](/mdyd-dev/marketplace-wedo/wiki/quote)  | quote object |
+| quote  | [`quote`](/mdyd-dev/marketplace-wedo-api-documentation/wiki/quote)  | quote object |
 | is_interested  | `boolean`  | describes when provider is interested (when bought a lead) |
 | is_estimate_requested  | `boolean`  |  |
 | has_seen_job  | `boolean`  | describes when provider has seen (displayed it) |
