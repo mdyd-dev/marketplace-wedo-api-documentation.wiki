@@ -52,8 +52,6 @@ The schema defines all the fields that exist for a `job` object.
 | date_time_preference  | `string`  | |
 | date_time_preference_specific_date  | `date`  | |
 | date_time_description  | `string`  | |
-| total_cost_estimate_from  | `integer`  | |
-| total_cost_estimate_to  | `integer`  | |
 | interested_businesses  | `integer`  | number of interested businesses (only when user is `seeker`)  |
 | attachments | array of `files` | _provide file type format_ |
 
@@ -95,8 +93,6 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | date_time_preference  |  |
 | date_time_preference_specific_date  | |
 | date_time_description  |  |
-| total_cost_estimate_from  | |
-| total_cost_estimate_to  | |
 
 Depending on `service_category` and `service_subcategory` there are available special fields by job service category: [Services special fields](#services-special-fields)
 
@@ -142,8 +138,6 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | date_time_preference  |  |
 | date_time_preference_specific_date  | |
 | date_time_description  |  |
-| total_cost_estimate_from  | |
-| total_cost_estimate_to  | |
 
 Depending on `service_category_id` and `service_subcategory_id` there are available special fields by job service category: [Services special fields](#services-special-fields)
 
