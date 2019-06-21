@@ -1,13 +1,12 @@
 ## Topics
-* [Send estimation request](#send-estimation-request)
+* [Get categories config](#get-categories-config)
 
 ***
 
-## Send estimation request
-Sends request for estimation to `matched provider` for `job` described by their IDs
+## Get categories config
+Get all categories and subcategories with labels
 
 ### Definition
-
 **GET /api/v1/jobs/categories**
 
 ### Example Request
