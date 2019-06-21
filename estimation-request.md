@@ -8,9 +8,9 @@ Sends request for estimation to `matched provider` for `job` described by their 
 
 ### Definition
 
-**GET /api/v1/jobs/\<jobid\>/estimation-request/\<providerid\>**
+**PUT /api/v1/jobs/\<jobid\>/estimation-request/\<providerid\>**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/jobs/123/estimation-request/321
+`$ curl -X PUT https://wedo.co.nz/api/v1/jobs/123/estimation-request/321
 
 ***
