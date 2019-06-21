@@ -3,6 +3,11 @@
 
 ***
 
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| new_password | `string` min length 8 characters |
+
 ## Change password
 Change password of current user
 
@@ -14,3 +19,5 @@ Change password of current user
 `$ curl -X PUT https://wedo.co.nz/api/v1/user/change-password -d '{"new_password": "some-new-password-123"}'`
 
 ***
+
+
