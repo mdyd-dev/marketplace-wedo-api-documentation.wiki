@@ -6,6 +6,7 @@
 * [jobs](/mdyd-dev/marketplace-wedo-api-documentation/wiki/jobs)
   * [matched-providers](/mdyd-dev/marketplace-wedo-api-documentation/wiki/matched-providers)
   * [estimation-request](/mdyd-dev/marketplace-wedo-api-documentation/wiki/estimation-request)
+  * [categories](/mdyd-dev/marketplace-wedo-api-documentation/wiki/categories)
 * Payments:
   * [add-credits](/mdyd-dev/marketplace-wedo-api-documentation/wiki/add-credits)
   * [auto-top-up](/mdyd-dev/marketplace-wedo-api-documentation/wiki/auto-top-up)
