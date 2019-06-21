@@ -11,6 +11,6 @@ Change password of current user
 **PUT /api/v1/user/change-password**
 
 ### Example Request
-`$ curl -X PUT https://wedo.co.nz/api/v1/user/change-password -d {new_password: "some-new-password-123"}`
+`$ curl -X PUT https://wedo.co.nz/api/v1/user/change-password -d '{"new_password": "some-new-password-123"}'`
 
 ***
