@@ -8,9 +8,9 @@ Deactivate account of current user
 
 ### Definition
 
-**GET /api/v1/user/deactivate-account**
+**PUT /api/v1/user/deactivate-account**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/user/deactivate-account`
+`$ curl -X PUT https://wedo.co.nz/api/v1/user/deactivate-account`
 
 ***
