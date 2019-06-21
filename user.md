@@ -17,6 +17,8 @@ POST /api/v1/user/login
 | --- | --- |
 | user_id | unique ID of authenticated user |
 | token | JWT that will be used to authorize any request |
+| first_name | `string` |
+| last_name | `string` |
 | mobile_number |  |
 | is_verified | `boolean` |
 | avatar_url | `string` \| `null` |
