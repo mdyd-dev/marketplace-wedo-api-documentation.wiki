@@ -4,6 +4,7 @@
 
 * [user](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user) (autentication, authorization, logout)
   * [change-password](/mdyd-dev/marketplace-wedo-api-documentation/wiki/change-password)
+  * [deactivate-account](/mdyd-dev/marketplace-wedo-api-documentation/wiki/deactivate-account)
 * [jobs](/mdyd-dev/marketplace-wedo-api-documentation/wiki/jobs)
   * [matched-providers](/mdyd-dev/marketplace-wedo-api-documentation/wiki/matched-providers)
   * [estimation-request](/mdyd-dev/marketplace-wedo-api-documentation/wiki/estimation-request)
