@@ -20,6 +20,7 @@ The schema defines all the fields that exist for a `business` object.
 | credentials  | array of `credential`  | |
 | services  | array of  `service`  | |
 | showcase | array of `files` | _provide file type format_ |
+| rating  | [`rating`](/mdyd-dev/marketplace-wedo-api-documentation/wiki/rating)  | rating object |
 
 ####  `credential` type
 | Field name  | Type | Description |
