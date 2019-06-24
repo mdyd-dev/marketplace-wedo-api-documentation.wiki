@@ -3,6 +3,7 @@
 ### Main sections
 
 * [user](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user) (autentication, authorization, logout)
+  * [create](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user-create)
   * [change-password](/mdyd-dev/marketplace-wedo-api-documentation/wiki/change-password)
   * [deactivate-account](/mdyd-dev/marketplace-wedo-api-documentation/wiki/deactivate-account)
 * [jobs](/mdyd-dev/marketplace-wedo-api-documentation/wiki/jobs)
