@@ -1,4 +1,4 @@
-## Create a Job
+## Create new user
 
 ### Arguments
 | Name  | Description |
@@ -6,7 +6,7 @@
 | first_name  | |
 | email  | |
 | password | at least 8 characters |
-| mobile_number | NZ correct phone number for example `+6480012345678` | 
+| mobile_number | NZ correct phone number, for example `+6480012345678` | 
 
 ### Definition
 
