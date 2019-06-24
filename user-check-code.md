@@ -16,6 +16,7 @@ Sends sms with verification code to current user
 
 ### Response
 `true` when code is valid 
+
 `false` when code is invalid
 
 ***
