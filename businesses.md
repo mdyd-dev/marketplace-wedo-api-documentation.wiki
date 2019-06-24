@@ -73,3 +73,21 @@ The schema defines all the fields that exist for a `business` object.
 `$ curl https://wedo.co.nz/api/v1/businesses/<id>`
 
 ***
+## List reviews
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| page | Current page of the collection. Default: `1` |
+| per_page | Maximum number of items to be returned in result set. Default: `20` |
+| search | Limit results to those matching a string. |
+| order | Order sort attribute ascending or descending. `desc` or `asc`. Default: `desc` |
+| orderby | Sort collection by object attribute. Default: `created_at`. One of: _provide proper fields_ |
+
+### Definition
+
+**GET /api/v1/businesses/\<id\>/reviews**
+
+### Example Request
+`$ curl https://wedo.co.nz/api/v1/businesses/\<id\>/reviews?page=3&per_page=25`
+
+***
