@@ -1,4 +1,4 @@
-## Sends sms with verification code
+## Sends sms or mail with verification code
 Sends sms with verification code to current user
 
 ### Definition
