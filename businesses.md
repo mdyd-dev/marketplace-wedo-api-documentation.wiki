@@ -74,6 +74,19 @@ The schema defines all the fields that exist for a `business` object.
 
 ***
 ## List reviews
+
+### Review schema
+The schema defines all the fields that exist for a `review` object.
+
+| Field name  | Type | Description |
+| --- | --- | --- |
+| id | `string` | |
+| reviewer_avatar  | `string`  | |
+| reviewer_name  | `string`  | |
+| review_content  | `string`  | |
+| reviewer_location  | `string`  | full address as `string` |
+| rate | `integer` |
+
 ### Arguments
 | Name  | Description |
 | --- | --- | 
