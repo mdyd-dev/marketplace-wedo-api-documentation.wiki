@@ -3,15 +3,15 @@
 ### Arguments
 | Name  | Description |
 | --- | --- | 
-| first_name  | |
-| avatar  | |
+| first_name  | `string` |
+| avatar  | `string` |
 
 ### Definition
 
-**POST /api/v1/user/create**
+**PUT /api/v1/user/update**
 
 ### Example request
 
-`$ curl -X POST https://wedo.co.nz/api/v1/user/create`
+`$ curl -X PUT https://wedo.co.nz/api/v1/user/update`
 
 ***
