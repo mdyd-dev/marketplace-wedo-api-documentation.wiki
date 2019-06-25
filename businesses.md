@@ -21,6 +21,7 @@ The schema defines all the fields that exist for a `business` object.
 | services  | array of  `service`  | |
 | showcase | array of `files` | _provide file type format_ |
 | rating  | [`rating`](/mdyd-dev/marketplace-wedo-api-documentation/wiki/rating)  | rating object |
+| website  | `string` for example `https://wedo.co.nz/` | |
 
 ####  `credential` type
 | Field name  | Type | Description |
