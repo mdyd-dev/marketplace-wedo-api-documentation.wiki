@@ -68,6 +68,7 @@ Depending on `service_category` and `service_subcategory` there are available sp
 | search | Limit results to those matching a string. |
 | order | Order sort attribute ascending or descending. `desc` or `asc`. Default: `desc` |
 | orderby | Sort collection by object attribute. Default: `created_at`. One of: _provide proper fields_ |
+| status | `open` \| 'closed' |
 
 ### Definition
 
