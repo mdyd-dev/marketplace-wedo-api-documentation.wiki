@@ -53,6 +53,7 @@ The schema defines all the fields that exist for a `job` object.
 | date_time_preference_specific_date  | `date`  | |
 | date_time_description  | `string`  | |
 | interested_businesses  | `integer`  | number of interested businesses (only when user is `seeker`)  |
+| distance  | `integer`  | distance to seeker (only when user is `provider`)  |
 | attachments | array of `files` | _provide file type format_ |
 
 Depending on `service_category` and `service_subcategory` there are available special fields by job service category: [Services special fields](#services-special-fields)
