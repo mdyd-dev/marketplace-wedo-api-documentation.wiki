@@ -13,4 +13,11 @@ Deactivate account of current user
 ### Example Request
 `$ curl -X PUT https://wedo.co.nz/api/v1/user/deactivate-account`
 
+### Example response
+```
+{
+  "result": true
+}
+```
+
 ***
