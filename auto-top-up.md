@@ -22,4 +22,11 @@ Set if there is auto **top up** active with given amount or not.
 
 ### Example Request
 `$ curl -X PUT https://wedo.co.nz/api/v1/auto-top-up`
+
+### Example response
+```
+{
+  "result": true
+}
+```
 ***
