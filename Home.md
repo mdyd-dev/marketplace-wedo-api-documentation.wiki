@@ -6,6 +6,7 @@
   * [create](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user-create)
   * [update](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user-update)
   * [change-password](/mdyd-dev/marketplace-wedo-api-documentation/wiki/change-password)
+  * [reset-password](/mdyd-dev/marketplace-wedo-api-documentation/wiki/reset-password)
   * [deactivate-account](/mdyd-dev/marketplace-wedo-api-documentation/wiki/deactivate-account)
   * [send-verification-code](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user-send-verification-code)
   * [check-code](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user-check-code)
