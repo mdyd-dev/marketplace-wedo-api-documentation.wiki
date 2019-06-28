@@ -16,4 +16,13 @@
 
 `$ curl -X POST https://wedo.co.nz/api/v1/user/create`
 
+### Example response
+
+```
+{
+  "user_id": "6",
+  "token": "NnwxNTYyODQ2NjQy--f89a68400148eaa570046fc3f134fbc08c7a0865"
+}
+```
+
 ***
