@@ -134,6 +134,7 @@ Depending on `service_category` and `service_subcategory` there are available sp
   ... fields for carpetcleaning
   "standard_sized_rooms": 3,
   "large_rooms_hallways": 0,
+  ...
   "carpet_cleaning_other": 5
 }
 ```
