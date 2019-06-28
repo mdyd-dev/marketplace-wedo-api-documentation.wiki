@@ -7,6 +7,7 @@
 | email  | |
 | password | at least 8 characters |
 | mobile_number | NZ correct phone number, for example `+6480012345678` | 
+| accept_tos | `boolean`, has to be true to create user | 
 
 ### Definition
 
