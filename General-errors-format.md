@@ -15,3 +15,10 @@ When error occurs a json formatted message is send:
 
 ### `errors` schema:
 
+| Field name  | Type | Description |
+| --- | --- | --- |
+| message | `string` | general error message |
+| extensions  | array of objects  | when needed, provides detailed information about errors and related fields  |
+
+
+
