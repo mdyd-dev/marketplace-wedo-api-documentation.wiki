@@ -9,7 +9,7 @@ The schema defines all the fields that exist for a `top-up` object.
 | Field name  | Type | Description |
 | --- | --- | --- |
 | id | `integer` |  |
-| job_id | `string` | |
+| job_id | `integer` | |
 | job_category | `string` | |
 | job_subcategory | `string` | |
 | job_withdrawn | `boolean` | |
