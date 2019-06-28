@@ -23,6 +23,15 @@ POST /api/v1/user/login
 | is_verified | `boolean` |
 | avatar_url | `string` \| `null` |
 
+```
+{
+  "user_id": "123",
+  "token": "fgwegfief-edgfgef",
+  ...
+  "avatar_url": "https://avatar-url-example.jpg"
+}
+```
+
 ### Errors
 
 ***
