@@ -95,6 +95,18 @@ The schema defines all the fields that exist for a `business` object.
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/businesses/<id>`
 
+
+### Example response
+
+```
+{
+  "id": "6",
+  "avatar_url": "https://some-avatar.png",
+   ...
+  "website": "https://wedo.co.nz/"
+}
+```
+
 ***
 ## List reviews
 
