@@ -1,0 +1,11 @@
+## Sends mail with instructions to reset password
+Sends mail with instructions to reset password to current user
+
+### Definition
+
+**PUT /api/v1/user/reset-password**
+
+### Example Request
+`$ curl -X PUT https://wedo.co.nz/api/v1/user/reset-password`
+
+***
