@@ -65,7 +65,7 @@ Add and sent payment request to user (seeker).
 `$ curl -X POST https://wedo.co.nz/api/v1/payment-requests`
 ***
 
-## pay payment request
+## Pay payment request
 If user is seeker:
 Pays payment request of user (provider).
 
