@@ -49,13 +49,13 @@ Get list of payment requests done by current user (provider).
   "total_items_count": 23,
   "items": [
     {
-      "id": "6",
+      "id": 6,
       "amount": 10000,
       ...
       "attachment_url": "https://some-attachment-url.pdf"
     },
     {
-      "id": "9",
+      "id": 9,
       "amount": 5000,
       ...
       "attachment_url": null
