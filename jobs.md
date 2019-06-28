@@ -210,6 +210,13 @@ Depending on `service_category_id` and `service_subcategory_id` there are availa
 
 `$ curl -X PUT https://wedo.co.nz/api/v1/jobs/<id> -d '{"service_category_id":"handyperson"}'`
 
+### Example response
+```
+{
+  "job_id": 12
+}
+```
+
 ***
 
 ## Provider special fields
