@@ -34,4 +34,28 @@ Retrieve up to 25 best `matched providers` for `job` described by ID
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/jobs/123/matched-providers
 
+### Example response
+```
+[
+  {
+    "id": "123",
+    "avatar_url": "https://avatar-url-example.jpg",
+    ...
+    "rating": {
+      "rate": 3.4,
+      "ratings": 22
+    }
+  },
+  {
+    "id": "124",
+    "avatar_url": "https://avatar-url-example.jpg",
+    ...
+    "rating": {
+      "rate": 3.5,
+      "ratings": 12
+    }
+  }
+]
+```
+
 ***
