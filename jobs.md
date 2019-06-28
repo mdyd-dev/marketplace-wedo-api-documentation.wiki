@@ -122,6 +122,22 @@ Depending on `service_category` and `service_subcategory` there are available sp
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/jobs/<id>`
 
+### Example response
+```
+{
+  "id": 23,
+  "current_payment_request_id": null,  
+  "service_category": "Carpet and furniture cleaning",
+  "service_category_id": "carpetcleaning",
+  ...
+  "attachments": [],
+  ... fields for carpetcleaning
+  "standard_sized_rooms": 3,
+  "large_rooms_hallways": 0,
+  "carpet_cleaning_other": 5
+}
+```
+
 ***
 
 ## Update a Job
