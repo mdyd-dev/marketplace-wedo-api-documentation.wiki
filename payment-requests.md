@@ -13,13 +13,13 @@ The schema defines all the fields that exist for a `payment-request` object.
 | id | `integer` |  |
 | amount | `integer`  | in cents |
 | comment | `text`  | |
+| created_at | `datetime` |  |
 | type | `string` | `onplatform` \| `offplatform` |
 | job_id | `string` \| `null` |  |
 | mobile_number | `string` \| `null` | NZ mobile number. |
 | payer_first_name | `string` \| `null` |  |
 | invoice_number | `string` \| `null` | |
 | attachment_url | `string` \| `null` | |
-| created_at | `datetime` |  |
 
 ***
 
@@ -42,6 +42,27 @@ Get list of payment requests done by current user (provider).
 `$ curl https://wedo.co.nz/api/v1/payment-requests`
 
 
+### Example response
+
+```
+{
+  "total_items_count": 23,
+  "items": [
+    {
+      "id": "6",
+      "amount": 10000,
+      ...
+      "attachment_url": "https://some-attachment-url.pdf"
+    },
+    {
+      "id": "9",
+      "amount": 5000,
+      ...
+      "attachment_url": null
+    }
+  ]
+}
+```
 ***
 
 ## Add payment request
