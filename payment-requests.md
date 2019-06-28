@@ -40,6 +40,8 @@ Get list of payment requests done by current user (provider).
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/payment-requests`
+
+
 ***
 
 ## Add payment request
@@ -63,6 +65,14 @@ Add and sent payment request to user (seeker).
 
 ### Example Request
 `$ curl -X POST https://wedo.co.nz/api/v1/payment-requests`
+
+### Example response
+```
+{
+  "payment_id": "6"  
+}
+```
+
 ***
 
 ## Pay payment request
@@ -81,4 +91,11 @@ Pays payment request of user (provider).
 
 ### Example Request
 `$ curl -X PUT https://wedo.co.nz/api/v1/payment-requests/<id> -d '{"amount":1200}'`
+
+### Example response
+```
+{
+  "result": true  
+}
+```
 ***
