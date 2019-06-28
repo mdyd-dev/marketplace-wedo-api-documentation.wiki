@@ -36,4 +36,27 @@ Get list of purchased top ups.
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/top-ups`
+
+### Example response
+
+```
+{
+  "total_items_count": 23,
+  "items": [
+    {
+      "id": "6",
+      "amount": 10000,
+      ...
+      "invoice_url": "https://url-to-optional-invoice-file.pdf"
+    },
+    {
+      "id": "9",
+      "amount": 9000,
+      ...
+      "invoice_url": null
+    }
+  ]
+}
+```
+
 ***
