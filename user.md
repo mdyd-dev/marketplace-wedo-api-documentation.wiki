@@ -16,7 +16,7 @@ POST /api/v1/user/login
 | Field | Description |
 | --- | --- |
 | user_id | unique ID of authenticated user |
-| token | JWT that will be used to authorize any request |
+| token | token that will be used to authorize any request |
 | first_name | `string` |
 | last_name | `string` |
 | mobile_number |  |
@@ -26,7 +26,7 @@ POST /api/v1/user/login
 ```
 {
   "user_id": "123",
-  "token": "fgwegfief-edgfgef",
+  "token": "NnwxNTYyODQ2NjQy--f89a68400148eaa570046fc3f134fbc08c7a0865",
   ...
   "avatar_url": "https://avatar-url-example.jpg"
 }
@@ -38,7 +38,7 @@ POST /api/v1/user/login
 
 ## Authorization
 
-Use retrieved `json web token` to authorize requests sending it via header:
+Use retrieved  `token` to authorize requests sending it via header:
 
 `Authorization: 'Bearer <token>'`
 
