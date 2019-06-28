@@ -1,4 +1,6 @@
-## General Error Schema
+## General Error Format
+
+When error occurs a json formatted message is send:
 
 ```
 {
@@ -10,4 +12,6 @@
   ]
 }
 ```
+
+### `errors` schema:
 
