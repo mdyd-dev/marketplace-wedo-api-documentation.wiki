@@ -9,7 +9,6 @@ The schema defines all the fields that exist for a `promo-code` object.
 | Field name  | Type | Description |
 | --- | --- | --- |
 | id | `string` | |
-| errors  | `object`  | |
 | already_used_count | integer | |
 | bonus_credits_cents | integer | |
 | bonus_credits_percent | `integer` \| `null` | |
@@ -36,4 +35,14 @@ Retrieve promo code info, is it valid or expired, etc.
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/promo-codes/123
+
+### Example response
+```
+{
+  "id": 23,
+  "already_used_count": 0,
+  ...
+  "user_id": 123
+}
+```
 ***
