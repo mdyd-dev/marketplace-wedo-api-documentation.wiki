@@ -11,7 +11,7 @@ The schema defines all the fields that exist for a `business` object.
 | Field name  | Type | Description |
 | --- | --- | --- |
 | id | `string` | |
-| avatar  | `string`  | |
+| avatar_url  | `string`  | |
 | name  | `string`  | |
 | description  | `string`  | |
 | location  | `string`  | full address as `string` |
