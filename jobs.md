@@ -78,6 +78,41 @@ Depending on `service_category` and `service_subcategory` there are available sp
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/jobs?page=3&per_page=25`
 
+### Example response
+```
+{
+  "total_items_count": 12,
+  "items": [
+    {
+      "id": 23,
+      "current_payment_request_id": null,
+      "service_category": "Carpet and furniture cleaning",
+      "service_category_id": "carpetcleaning",
+      ...
+      "attachments": [],
+      ... fields for carpetcleaning
+      "standard_sized_rooms": 3,
+      "large_rooms_hallways": 0,
+      ...
+      "carpet_cleaning_other": 5
+    },
+    {
+      "id": 23,
+      "current_payment_request_id": null,
+      "service_category": "Handyperson",
+      "service_category_id": "handyperson",
+      ...
+      "attachments": [],
+      ... fields for handyperson
+      "handyperson_general_help": 3,
+      "handyperson_rubbish_removal": 0,
+      ...
+      "handyperson_fit_doors": 0
+    }
+  ]
+}
+```
+
 ***
 
 ## Create a Job
