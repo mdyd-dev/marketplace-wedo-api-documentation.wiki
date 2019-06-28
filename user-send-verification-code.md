@@ -13,4 +13,11 @@ Sends sms with verification code to current user
 ### Example Request
 `$ curl -X PUT https://wedo.co.nz/api/v1/user/send-verification-code`
 
+### Example response
+```
+{
+  "result": true
+}
+```
+
 ***
