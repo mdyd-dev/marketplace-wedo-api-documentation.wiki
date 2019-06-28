@@ -13,4 +13,11 @@ Sends request for estimation to `matched provider` for `job` described by their 
 ### Example Request
 `$ curl -X PUT https://wedo.co.nz/api/v1/jobs/123/estimation-request/321
 
+### Example response
+```
+{
+  "result": true
+}
+```
+
 ***
