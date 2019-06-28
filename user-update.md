@@ -14,4 +14,11 @@
 
 `$ curl -X PUT https://wedo.co.nz/api/v1/user/update`
 
+### Example response
+```
+{
+  "result": true
+}
+```
+
 ***
