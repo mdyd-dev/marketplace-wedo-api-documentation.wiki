@@ -138,4 +138,25 @@ The schema defines all the fields that exist for a `review` object.
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/businesses/\<id\>/reviews?page=3&per_page=25`
 
+### Example response
+```
+{
+  "total_items_count": 23,
+  "items": [
+    {
+      "id": "6",
+      "reviewer_avatar": "https://some-avatar.png",
+      ...
+     "rate": 3
+    },
+    {
+      "id": "9",
+      "reviewer_avatar": "https://another-avatar.png",
+      ...
+      "rate": 4     
+    }
+  ]
+}
+```
+
 ***
