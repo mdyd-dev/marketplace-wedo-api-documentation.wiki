@@ -1,6 +1,6 @@
-# General Response Schema
+## General Response Schema
 
 Response is always in json format. 
 
-# General Errors Schema
+## General Errors Schema
 
