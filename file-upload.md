@@ -37,6 +37,15 @@ Returns `file` object (with `id`, `file_url` and `name` (?) )
 
 `$ curl -X POST https://wedo.co.nz/api/v1/files`
 
+### Example response
+```
+{
+  "id": 23,
+  "file_url": "https://uploaded-file-url.pdf",
+  "name": "uploaded-file-url.pdf"
+}
+```
+
 ***
 
 ## Retrieve a File
@@ -52,6 +61,15 @@ Returns `file` object (with `id`, `file_url` and `name` (?) )
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/files/<id>`
+
+### Example response
+```
+{
+  "id": 23,
+  "file_url": "https://uploaded-file-url.pdf",
+  "name": "uploaded-file-url.pdf"
+}
+```
 
 ***
 
@@ -72,5 +90,14 @@ Returns `file` object (with `id`, `file_url` and `name` (?) )
 ### Example request
 
 `$ curl -X PUT https://wedo.co.nz/api/v1/files/<id> -d '{"file":"File"}'`
+
+### Example response
+```
+{
+  "id": 23,
+  "file_url": "https://uploaded-file-url.pdf",
+  "name": "uploaded-file-url.pdf"
+}
+```
 
 ***
