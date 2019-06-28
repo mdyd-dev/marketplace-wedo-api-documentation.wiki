@@ -8,4 +8,11 @@ Sends mail with instructions to reset password to current user
 ### Example Request
 `$ curl -X PUT https://wedo.co.nz/api/v1/user/reset-password`
 
+### Example response
+```
+{
+  "result": true
+}
+```
+
 ***
