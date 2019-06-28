@@ -141,6 +141,13 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 `$ curl -X POST https://wedo.co.nz/api/v1/jobs`
 
+### Example response
+```
+{
+  "job_id": 12
+}
+```
+
 ***
 
 ## Retrieve a Job
