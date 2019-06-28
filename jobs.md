@@ -37,7 +37,7 @@ The schema defines all the fields that exist for a `job` object.
 | Field name  | Type | Description |
 | --- | --- | --- |
 | id | `string` | |
-| current_payment_request_id  | `string`\| null  | |
+| current_payment_request_id  | `string` \| `null`  | |
 | service_category  | `string`  | service category name, for example "Building" |
 | service_category_id  | `string`  | service category id, allowed values: `architectdrafting`, `bricklaying`, `building`, `carpetcleaning`, `carwashing`, `cleaning`, `concreting`, `electrical`, `flooring`, `gardening`, `gibplastering`, `handyperson`, `housewashing`, `interiordesign`, `ithelp`, `landscaping`, `locksmith`, `moving`, `painting`, `plumbing`, `roofing`, `tiling`  |
 | service_subcategory  | `string`  | service subcategory name, for example "Decking" |
