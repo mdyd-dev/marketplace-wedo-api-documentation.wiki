@@ -32,4 +32,53 @@ Get list of received payments for current user (provider). Grouped as Stripe pro
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/received-payments`
+
+### Example response
+
+```
+{
+  "total_items_count": 23,
+  "items": [
+    {
+      "id": "6",
+      "arrived_at": "2019-06-27T11:12:49.850Z",
+      ...
+      "payments": [
+        {
+          "id": 6,
+          "amount": 10000,
+          ...
+          "attachment_url": "https://some-attachment-url.pdf"
+        },
+        {
+          "id": 9,
+          "amount": 5000,
+          ...
+          "attachment_url": null
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "arrived_at": "2019-06-27T11:12:49.850Z",
+      ...
+      "payments": [
+        {
+          "id": 6,
+          "amount": 10000,
+          ...
+          "attachment_url": "https://some-attachment-url.pdf"
+        },
+        {
+          "id": 9,
+          "amount": 5000,
+          ...
+          "attachment_url": null
+        }
+      ]
+    }
+  ]
+}
+```
+
 ***
