@@ -23,4 +23,11 @@ Returns error when `amount` or `promo_code_id` is invalid
 
 ### Example Request
 `$ curl -X POST https://wedo.co.nz/api/v1/add-credit`
+
+### Example response
+```
+{
+  "result": true
+}
+```
 ***
