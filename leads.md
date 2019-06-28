@@ -36,4 +36,27 @@ Get list of purchased leads.
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/leads`
+
+### Example response
+
+```
+{
+  "total_items_count": 23,
+  "items": [
+    {
+      "id": "6",
+      "job_id": 1234,
+      ...
+      "credits_cents": 10000
+    },
+    {
+      "id": "9",
+      "job_id": 1235,
+      ...
+      "credits_cents": 5000
+    }
+  ]
+}
+```
+
 ***
