@@ -18,6 +18,13 @@ Change password of current user
 ### Example Request
 `$ curl -X PUT https://wedo.co.nz/api/v1/user/change-password -d '{"new_password": "some-new-password-123"}'`
 
+### Example response
+```
+{
+  "result": true
+}
+```
+
 ***
 
 
