@@ -12,7 +12,7 @@ Sends mail with instructions to reset password to current user
 **PUT /api/v1/user/reset-password**
 
 ### Example Request
-`$ curl -X PUT https://wedo.co.nz/api/v1/user/reset-password`
+`$ curl -X PUT https://wedo.co.nz/api/v1/user/reset-password -d '{"email":"user@email.com"}'`
 
 ### Example response
 ```
