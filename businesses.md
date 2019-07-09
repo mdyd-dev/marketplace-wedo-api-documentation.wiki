@@ -2,7 +2,7 @@
 * [Schema](#schema)
 * [List businesses](#list-businesses)
 * [Retrieve a Business](#retrieve-a-business)
-
+* [List reviews](#list-reviews)
 ***
 
 ## Schema
