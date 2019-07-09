@@ -121,6 +121,7 @@ The schema defines all the fields that exist for a `review` object.
 | review_content  | `string` | |
 | reviewer_city  | `string` | |
 | rate | `integer` |
+| comment | `text` |
 
 ### Arguments
 | Name  | Description |
