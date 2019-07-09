@@ -161,3 +161,28 @@ The schema defines all the fields that exist for a `review` object.
 ```
 
 ***
+
+## Add review
+Add seeker review to provider.
+
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| rate | `integer` |
+| comment | `text` |
+
+### Definition
+
+**POST /api/v1/businesses/\<id\>/reviews**
+
+### Example Request
+`$ curl -X POST https://wedo.co.nz/api/v1/businesses/\<id\>/reviews`
+
+### Example response
+```
+{
+  "review_id": "6"  
+}
+```
+
+***
