@@ -49,3 +49,22 @@ Logs out current user
 ### Definition:
 
 GET /api/v1/user/logout
+
+## Retrieve user data
+
+Get data of logged in user
+
+### Definition:
+
+GET /api/v1/user
+
+### Response
+
+```
+{
+  "user_id": "123",
+  "first_name": "John",
+  ...
+  "avatar_url": "https://avatar-url-example.jpg"
+}
+```
