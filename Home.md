@@ -27,3 +27,4 @@
 * [promo-codes](/mdyd-dev/marketplace-wedo-api-documentation/wiki/promo-codes)
 * [businesses](/mdyd-dev/marketplace-wedo-api-documentation/wiki/businesses)
 * [file-upload](/mdyd-dev/marketplace-wedo-api-documentation/wiki/file-upload)
+* [notifications](/mdyd-dev/marketplace-wedo-api-documentation/wiki/notifications)
