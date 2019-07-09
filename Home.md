@@ -21,7 +21,7 @@
 * Purchase History:
   * [top-ups](/mdyd-dev/marketplace-wedo-api-documentation/wiki/top-ups)
   * [leads](/mdyd-dev/marketplace-wedo-api-documentation/wiki/leads)
-  * [current-balance](mdyd-dev/marketplace-wedo-api-documentation/wiki/current-balance)
+  * [current-balance](/mdyd-dev/marketplace-wedo-api-documentation/wiki/current-balance)
 * [payment-requests](/mdyd-dev/marketplace-wedo-api-documentation/wiki/payment-requests)
 * [received-payments](/mdyd-dev/marketplace-wedo-api-documentation/wiki/received-payments)
 * [promo-codes](/mdyd-dev/marketplace-wedo-api-documentation/wiki/promo-codes)
