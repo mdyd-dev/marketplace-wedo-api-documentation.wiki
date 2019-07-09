@@ -8,7 +8,6 @@ The schema defines all the fields that exist for a `current-balance` object.
 
 | Field name  | Type | Description |
 | --- | --- | --- |
-
 | current_balance | `integer` | in cents |
 
 ***
