@@ -4,6 +4,7 @@
 * [Retrieve a Notification](#retrieve-a-notification)
 * [Mark as read](#mark-as-read)
 * [Mark all as read](#mark-all-as-read)
+* [Get unread count](#get-unread-count)
 ***
 
 ## Schema
