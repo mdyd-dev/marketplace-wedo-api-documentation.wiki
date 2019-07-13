@@ -19,6 +19,8 @@
 
 ### Example response
 
+first time:
+
 ```
 {
   "errors":null,
@@ -31,4 +33,8 @@
 }
 ```
 
+second time:
+```
+{"errors":{"email":"This email is already taken"},"result":null}
+```
 ***
