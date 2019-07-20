@@ -2,20 +2,22 @@
 
 ### Definition:
 
-POST /api/v1/user/login
+POST /api/user/login
 
 ### Request body:
 
 | Field | Description |
 | --- | --- |
-| login |  |
+| email |  |
 | password |  |
+
+curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -d '{"email": "user@example.com", "password": "secretpassword"}' "https://wedo.staging.oregon.platform-os.com/api/user/login"
 
 ### Response
 
 | Field | Description |
 | --- | --- |
-| user_id | unique ID of authenticated user |
+| id | unique ID of authenticated user |
 | token | token that will be used to authorize any request |
 | first_name | `string` |
 | last_name | `string` |
