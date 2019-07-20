@@ -4,21 +4,19 @@ Sends mail with instructions to reset password to current user
 ### Arguments
 | Name  | Description |
 | --- | --- | 
-| email  | `string` |
-
+| properties -> email  | `string` |
 
 ### Definition
 
 **PUT /api/v1/user/reset-password**
 
 ### Example Request
-`$ curl -X PUT https://wedo.co.nz/api/v1/user/reset-password -d '{"email":"user@email.com"}'`
+curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -d '{"properties": { "email": "test@example.com"} }' "https://wedo.staging.oregon.platform-os.com/api/user/recover-password"
 
 ### Example response
 ```
-{
-  "result": true
-}
+{"errors":null,
+"result":{"model":{"id":"15109"}}}
 ```
 
 ***
