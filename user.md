@@ -11,7 +11,9 @@ POST /api/user/login
 | email |  |
 | password |  |
 
+```
 curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -d '{"email": "user@example.com", "password": "secretpassword"}' "https://wedo.staging.oregon.platform-os.com/api/user/login"
+```
 
 ### Response
 
