@@ -11,7 +11,9 @@ Sends mail with instructions to reset password to current user
 **PUT /api/v1/user/reset-password**
 
 ### Example Request
+```
 curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -d '{"properties": { "email": "test@example.com"} }' "https://wedo.staging.oregon.platform-os.com/api/user/recover-password"
+```
 
 ### Example response
 ```
