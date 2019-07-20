@@ -40,7 +40,7 @@ POST /api/v1/user/login
 
 Use retrieved  `token` to authorize requests sending it via header:
 
-`Authorization: 'Bearer <token>'`
+`UserTemporaryToken: <token>`
 
 ## Logout
 
