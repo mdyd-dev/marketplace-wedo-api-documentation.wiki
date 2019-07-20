@@ -34,6 +34,11 @@ curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -
 }
 ```
 
+Example response:
+```
+{"id":"6","token":"NnwxNTY0ODQzODk5--cc139f74db7d80e65d6c7350a8bec8db4e414e5e","first_name":"John","last_name":null,"default":{"id":"6","mobile_number":"64211234567","profile_photo":{"url":"https://example.com/thumb_image.jpg"}}}
+```
+
 ### Errors
 
 ***
