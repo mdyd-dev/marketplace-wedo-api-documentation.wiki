@@ -21,10 +21,8 @@ curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -
 | token | token that will be used to authorize any request |
 | first_name | `string` |
 | last_name | `string` |
-| mobile_number |  |
-| is_verified | `boolean` |
-| avatar_url | `string` \| `null` |
-
+| default -> mobile_number | 
+| default -> profile_photo -> url | `string` \| 
 ```
 {
   "user_id": "123",
