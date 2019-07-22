@@ -3,7 +3,7 @@
 ### Main sections
 
 * [General errors format](/mdyd-dev/marketplace-wedo-api-documentation/wiki/General-errors-format)
-* [user](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user) (autentication, authorization, logout, retireve user data)
+* [user](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user) (autentication, authorization, logout, retrieve user data)
   * [create](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user-create)
   * [update](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user-update)
   * [change-password](/mdyd-dev/marketplace-wedo-api-documentation/wiki/change-password)
