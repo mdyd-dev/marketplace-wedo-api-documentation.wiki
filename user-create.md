@@ -7,6 +7,7 @@
 | email  | `string` |
 | password  | `string` |
 | profiles -> default -> properties -> verified_mobile_number  | `string` |
+| profiles -> default -> custom_images -> profile_photo -> raw_image_url  | `string` |
 
 ### Definition
 
