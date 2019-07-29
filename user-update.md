@@ -10,7 +10,7 @@
 
 ### Definition
 
-**PUT /api/v1/user/update**
+**PUT /api/user/update**
 
 ### Example request
 
