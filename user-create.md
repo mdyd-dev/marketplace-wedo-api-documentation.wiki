@@ -10,7 +10,7 @@
 
 ### Definition
 
-**PUT /api/user/create_seeker**
+**POST /api/user/create_seeker**
 
 Example request
 $ curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -d '{"first_name": "John", "email": "john_doe@example.com", "password": "mypassword", "profiles": { "default": { "properties": { "verified_mobile_number": "6491234567" } } } }' "https://wedo.staging.oregon.platform-os.com/api/user/create_seeker"
