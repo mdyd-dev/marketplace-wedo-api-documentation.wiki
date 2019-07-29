@@ -8,7 +8,7 @@ Sends mail with instructions to reset password to current user
 
 ### Definition
 
-**PUT /api/v1/user/reset-password**
+**PUT /api/user/reset-password**
 
 ### Example Request
 ```
