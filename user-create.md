@@ -1,0 +1,27 @@
+## Create user (seeker)
+
+### Arguments
+| Name  | Description |
+| --- | --- | 
+| first_name  | `string` |
+| email  | `string` |
+| password  | `string` |
+| profiles -> default -> properties -> verified_mobile_number  | `string` |
+
+### Definition
+
+**PUT /api/user/create_seeker**
+
+Example request
+$ curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -d '{"first_name": "John", "email": "john_doe@example.com", "password": "mypassword", "profiles": { "default": { "properties": { "verified_mobile_number": "6491234567" } } } }' "https://wedo.staging.oregon.platform-os.com/api/user/create_seeker"
+
+### Example response
+```
+{
+  "errors":null,
+  "result": {
+    "user":{"id":"6","first_name":"Jane"}
+  }
+}
+```
+***
