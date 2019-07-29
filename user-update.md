@@ -4,7 +4,7 @@
 | Name  | Description |
 | --- | --- | 
 | first_name  | `string` |
-| profiles -> default -> custom_images -> profile_photo -> image  | `file` |
+| profiles -> default -> custom_images -> profile_photo -> raw_image_url  | `string` |
 
 ### Definition
 
