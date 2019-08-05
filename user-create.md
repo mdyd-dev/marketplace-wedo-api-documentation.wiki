@@ -25,4 +25,23 @@ $ curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json'
   }
 }
 ```
+
+first time:
+
+```
+{
+  "errors":null,
+  "result":{
+    "user":  {
+      "id":"17",
+      "token":"MTd8MTU2NDIzOTkyNw==--483c589f98bd777ca0cd7595b0171cf75732e17e"}
+    }
+  }
+}
+```
+
+second time:
+```
+{"errors":{"email":"This email is already taken"},"result":null}
+```
 ***
