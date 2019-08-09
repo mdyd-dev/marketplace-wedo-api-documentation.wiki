@@ -20,7 +20,7 @@ The schema defines all the fields that exist for a `matched-provider` object.
 | is_estimate_requested  | `boolean`  |  |
 | has_seen_job  | `boolean`  | describes when provider has seen (displayed it) |
 | rating  | [`rating`](/mdyd-dev/marketplace-wedo-api-documentation/wiki/rating)  | rating object |
-| seeker_review  | [`rating`](/mdyd-dev/marketplace-wedo-api-documentation/wiki/review)  | review object; Review done by current user (seeker) |
+| seeker_review  | [`review`](/mdyd-dev/marketplace-wedo-api-documentation/wiki/review)  | review object; Review done by current user (seeker) |
 
 
 ***
