@@ -60,15 +60,35 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 ***
 
-## List jobs
-### Arguments
+## List jobs (as Provider)
+### Arguments 
 | Name  | Description |
 | --- | --- | 
 | page | Current page of the collection. Default: `1` |
 | per_page | Maximum number of items to be returned in result set. Default: `20` |
 | search | Limit results to those matching a string. |
-| order | Order sort attribute ascending or descending. `desc` or `asc`. Default: `desc` |
-| orderby | Sort collection by object attribute. Default: `created_at`. One of: _provide proper fields_ |
+| status | `open` \| `closed` , default: `open` |
+
+The order is by created_at DESC. 
+
+### Definition
+
+**GET /api/v1/jobs**
+
+### Example Request
+`$ curl https://wedo.co.nz/api/jobs?page=3&per_page=25`
+
+### Example response
+```
+ ...
+```
+
+## List jobs (as Seeker)
+### Arguments 
+| Name  | Description |
+| --- | --- | 
+| page | Current page of the collection. Default: `1` |
+| per_page | Maximum number of items to be returned in result set. Default: `20` |
 | status | `open` \| `closed` , default: `open` |
 
 ### Definition
@@ -76,43 +96,12 @@ Depending on `service_category` and `service_subcategory` there are available sp
 **GET /api/v1/jobs**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/jobs?page=3&per_page=25`
+`$ curl https://wedo.co.nz/api/jobs/list?page=3&per_page=25`
 
 ### Example response
 ```
-{
-  "total_items_count": 12,
-  "items": [
-    {
-      "id": 23,
-      "current_payment_request_id": null,
-      "service_category": "Carpet and furniture cleaning",
-      "service_category_id": "carpetcleaning",
-      ...
-      "attachments": [],
-      ... fields for carpetcleaning
-      "standard_sized_rooms": 3,
-      "large_rooms_hallways": 0,
-      ...
-      "carpet_cleaning_other": 5
-    },
-    {
-      "id": 23,
-      "current_payment_request_id": null,
-      "service_category": "Handyperson",
-      "service_category_id": "handyperson",
-      ...
-      "attachments": [],
-      ... fields for handyperson
-      "handyperson_general_help": 3,
-      "handyperson_rubbish_removal": 0,
-      ...
-      "handyperson_fit_doors": 0
-    }
-  ]
-}
+{"total_entries":1,"total_pages":1,"has_next_page":false,"has_previous_page":false,"results":[{"id":"5","slug":"7bff84","creator_id":"6","created_at":"2019-06-18T09:40:38.755Z","location":{"street":"Remuera Road","suburb":"Remuera","city":"Auckland"},"creator":null,"current_payment_request_id":null,"service_category":"carpetcleaning","status":"expired","awarded_at":null,"message_threads":[],"unseen_quotes":[]}]}
 ```
-
 ***
 
 ## Create a Job
