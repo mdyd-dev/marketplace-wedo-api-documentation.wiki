@@ -148,25 +148,79 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 ### Definition
 
-**GET /api/v1/jobs/\<id\>**
+**GET /api/jobs/\<id\>**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/jobs/<id>`
+`$ curl https://wedo-api.staging.oregon.platform-os.com/api/jobs/<id>`
 
 ### Example response
 ```
 {
-  "id": 23,
-  "current_payment_request_id": null,  
-  "service_category": "Carpet and furniture cleaning",
-  "service_category_id": "carpetcleaning",
-  ...
-  "attachments": [],
-  ... fields for carpetcleaning
-  "standard_sized_rooms": 3,
-  "large_rooms_hallways": 0,
-  ...
-  "carpet_cleaning_other": 5
+  "results": [
+    {
+      "id": "5",
+      "properties": {
+        "closed": true,
+        "status": "expired",
+        "selectors": [
+          "carpet_cleaning_rooms",
+          "carpet_cleaning_rugs",
+          "furniture_cleaning"
+        ],
+        "expired_at": "2019-06-21T06:15:04.000Z",
+        "large_rugs": 0,
+        "dinning_chairs": 0,
+        "service_category": "carpetcleaning",
+        "define_job_when_at": "2019-06-18T09:41:19.000Z",
+        "small_rugs_runners": 1,
+        "date_time_preference": "specific",
+        "large_rooms_hallways": 2,
+        "standard_sized_rooms": 0,
+        "carpet_cleaning_other": 0,
+        "date_time_description": "any",
+        "define_job_service_at": "2019-06-18T09:40:54.000Z",
+        "define_job_summary_at": "2019-06-18T09:41:19.000Z",
+        "define_job_location_at": "2019-06-18T09:41:14.000Z",
+        "double_seat_couch_sofa": 0,
+        "single_seat_couch_sofa": 0,
+        "total_cost_estimate_to": 260,
+        "triple_seat_couch_sofa": 1,
+        "total_cost_estimate_from": 183
+      },
+      "created_at": "2019-06-18T09:40:38.755Z",
+      "creator_id": "6",
+      "closed": "true",
+      "service_category": "carpetcleaning",
+      "service_subcategory": null,
+      "custom_address": {
+        "address": "122 Remuera Road, Remuera, Auckland"
+      },
+      "gallery_items": [],
+      "location": {
+        "address": "122 Remuera Road, Remuera, Auckland",
+        "street": "Remuera Road",
+        "suburb": "Remuera",
+        "city": "Auckland",
+        "state": "Auckland",
+        "lat": -36.8738338,
+        "lng": 174.7838921
+      },
+      "moving_to_location": null,
+      "creator": {
+        "first_name": "Jane",
+        "last_name": Doe,
+        "email": "email@example.com",
+        "id": "6",
+        "slug": "jane",
+        "default_profile": {
+          "profile_photo": {
+            "url": "https://s3.example.com/image.png"
+          },
+          "phone": null
+        }
+      }
+    }
+  ]
 }
 ```
 
