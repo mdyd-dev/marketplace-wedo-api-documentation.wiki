@@ -18,6 +18,7 @@
 * Payments:
   * [add-credits](/mdyd-dev/marketplace-wedo-api-documentation/wiki/add-credits)
   * [auto-top-up](/mdyd-dev/marketplace-wedo-api-documentation/wiki/auto-top-up)
+  * [top-up-balance-limit](/mdyd-dev/marketplace-wedo-api-documentation/wiki/top-up-balance-limit)
 * Purchase History:
   * [top-ups](/mdyd-dev/marketplace-wedo-api-documentation/wiki/top-ups)
   * [leads](/mdyd-dev/marketplace-wedo-api-documentation/wiki/leads)
