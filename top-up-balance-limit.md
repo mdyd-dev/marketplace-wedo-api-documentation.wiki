@@ -4,7 +4,7 @@
 
 ***
 ## Schema
-The schema defines all the fields that exist for a `current-balance` object.
+The schema defines all the fields that exist for a `top_up_limit` object.
 
 | Field name  | Type | Description |
 | --- | --- | --- |
