@@ -25,10 +25,25 @@ curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -
 | last_name | `string` |
 | default -> mobile_number | 
 | default -> profile_photo -> url | `string` | 
+| default -> verified_by_email | `string` | 
+| default -> verified_by_mobile | `string` | 
 
 Example response:
 ```
-{"id":"6","token":"NnwxNTY0ODQzODk5--cc139f74db7d80e65d6c7350a8bec8db4e414e5e","first_name":"John","last_name":null,"default":{"mobile_number":"64211234567","profile_photo":{"url":"https://example.com/thumb_image.jpg"}}}
+{
+  "id":"6",
+  "token":"NnwxNTY0ODQzODk5--cc139f74db7d80e65d6c7350a8bec8db4e414e5e",
+  "first_name":"John",
+  "last_name":null,
+  "default": {
+    "mobile_number":"64211234567",
+    "profile_photo": {
+      "url":"https://example.com/thumb_image.jpg"
+    },
+    "verified_by_email":null,
+    "verified_by_mobile":"true"
+  }
+}
 ```
 
 ### Errors
@@ -64,5 +79,16 @@ curl -H 'UserTemporaryToken: NnwxNTY0ODQ0MjY5--7c5477e3cc06a855dd220c30a5929980c
 ### Response
 
 ```
-{"id":"6","token":"NnwxNTY0ODQzODk5--cc139f74db7d80e65d6c7350a8bec8db4e414e5e","first_name":"John","last_name":null,"default":{"mobile_number":"64211234567","profile_photo":{"url":"https://example.com/thumb_image.jpg"}}}
+{  
+  "id":"6",
+  "token":"NnwxNTY0ODQzODk5--cc139f74db7d80e65d6c7350a8bec8db4e414e5e",
+  "first_name":"John",
+  "last_name":null,
+  "default":{  
+    "mobile_number":"64211234567",
+    "profile_photo":{  
+      "url":"https://example.com/thumb_image.jpg"
+    }
+  }
+}
 ```
