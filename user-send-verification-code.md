@@ -1,22 +1,37 @@
-## Sends sms or mail with verification code
-Sends sms with verification code to current user
+## Sends sms or email with verification code
+Sends sms or email with verification code to current user
 
-### Arguments
+
+### Definition
+
+**POST /api/verification/create**
+
+### Request body
+
 | Name  | Description |
 | --- | --- | 
 | type  | `mobile` or `email` |
 
-### Definition
+### Response
 
-**PUT /api/v1/user/send-verification-code**
+| Field | Description |
+| --- | --- |
+| result->model->id | `string` verification id |
+| result->model->user_id | `string` user under verification id |
 
 ### Example Request
-`$ curl -X PUT https://wedo.co.nz/api/v1/user/send-verification-code`
+`curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -H 'UserTemporaryToken: NDk1NTd8MTU2OTQyMDEwNg==--f8a1dfc996d83f11f30b57d5fe304135285cbbf2' -d '{"type": "mobile"}' "https://wedo-qa.staging.oregon.platform-os.com/api/verification/create"`
 
 ### Example response
 ```
 {
-  "result": true
+  "errors":null,
+  "result":{
+    "model":{
+      "id":"1826536",
+      "user_id":"49557"
+    }
+  }
 }
 ```
 
