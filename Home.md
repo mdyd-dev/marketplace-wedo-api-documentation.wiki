@@ -10,7 +10,7 @@
   * [reset-password](/mdyd-dev/marketplace-wedo-api-documentation/wiki/reset-password)
   * [deactivate-account](/mdyd-dev/marketplace-wedo-api-documentation/wiki/deactivate-account)
   * [send-verification-code](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user-send-verification-code)
-  * [verify-user](/mdyd-dev/marketplace-wedo-api-documentation/wiki/user-check-code)
+  * [verify-user](/mdyd-dev/marketplace-wedo-api-documentation/wiki/verify-user)
 * [jobs](/mdyd-dev/marketplace-wedo-api-documentation/wiki/jobs)
   * [matched-providers](/mdyd-dev/marketplace-wedo-api-documentation/wiki/matched-providers)
   * [estimation-request](/mdyd-dev/marketplace-wedo-api-documentation/wiki/estimation-request)
