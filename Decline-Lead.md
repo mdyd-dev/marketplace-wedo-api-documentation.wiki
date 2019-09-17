@@ -1,6 +1,6 @@
 ### Definition:
 
-PATCH /api/job/decline-lead
+PATCH /api/jobs/decline-lead
 
 ```
 curl -X PATCH -H 'Accept: application/json' -H 'Content-Type: application/json' -H 'UserTemporaryToken: NTU5NTV8MTU2OTg0MTQ2MQ==--93393a6dd22bc26a5edc5e83439833961aca0c62' "https://wedo-qa.staging.oregon.platform-os.com/api/job/decline-lead"
