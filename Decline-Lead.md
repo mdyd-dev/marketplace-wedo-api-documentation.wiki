@@ -3,7 +3,7 @@
 PATCH /api/jobs/decline-lead/<job_id>
 
 ```
-curl -X PATCH -H 'Accept: application/json' -H 'Content-Type: application/json' -H 'UserTemporaryToken: NTU5NTV8MTU2OTg0MTQ2MQ==--93393a6dd22bc26a5edc5e83439833961aca0c62' "https://wedo-qa.staging.oregon.platform-os.com/api/job/decline-lead/1190"
+curl -X PATCH -H 'Accept: application/json' -H 'Content-Type: application/json' -H 'UserTemporaryToken: NTU5NTV8MTU2OTg0MTQ2MQ==--93393a6dd22bc26a5edc5e83439833961aca0c62' "https://wedo-qa.staging.oregon.platform-os.com/api/jobs/decline-lead/1190"
 ```
 
 ### Response
