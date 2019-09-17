@@ -2,14 +2,8 @@
 
 PATCH /api/job/decline-lead
 
-### Request body:
-
-| Field | Description |
-| --- | --- |
-| job_id | `String` id of the job |
-
 ```
-curl -X PATCH -H 'Accept: application/json' -H 'Content-Type: application/json' -H 'UserTemporaryToken: NTU5NTV8MTU2OTg0MTQ2MQ==--93393a6dd22bc26a5edc5e83439833961aca0c62' -d '{"job_id": "1190"}' "https://wedo-qa.staging.oregon.platform-os.com/api/job/decline-lead"
+curl -X PATCH -H 'Accept: application/json' -H 'Content-Type: application/json' -H 'UserTemporaryToken: NTU5NTV8MTU2OTg0MTQ2MQ==--93393a6dd22bc26a5edc5e83439833961aca0c62' "https://wedo-qa.staging.oregon.platform-os.com/api/job/decline-lead"
 ```
 
 ### Response
