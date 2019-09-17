@@ -1,4 +1,3 @@
-## Accept lead
 ### Definition:
 
 PATCH /api/job/accept-lead
