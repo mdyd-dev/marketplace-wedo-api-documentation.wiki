@@ -16,6 +16,7 @@
   * [estimation-request](/mdyd-dev/marketplace-wedo-api-documentation/wiki/estimation-request)
   * [categories](/mdyd-dev/marketplace-wedo-api-documentation/wiki/categories)
   * [accept-lead](/mdyd-dev/marketplace-wedo-api-documentation/wiki/accept-lead)
+  * [decline-lead](/mdyd-dev/marketplace-wedo-api-documentation/wiki/decline-lead)
 * Payments:
   * [add-credits](/mdyd-dev/marketplace-wedo-api-documentation/wiki/add-credits)
   * [auto-top-up](/mdyd-dev/marketplace-wedo-api-documentation/wiki/auto-top-up)
