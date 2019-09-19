@@ -17,7 +17,7 @@ Retrieve current balance info.
 
 ### Definition
 
-**GET /api/v1/current-balance**
+**GET /api/current-balance**
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/v1/current-balance
