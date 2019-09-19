@@ -28,10 +28,10 @@ Get list of received payments for current user (provider). Grouped as Stripe pro
 
 ### Definition
 
-**GET /api/v1/received-payments**
+**GET /api/received-payments**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/received-payments`
+`$ curl https://wedo.co.nz/api/received-payments`
 
 ### Example response
 
