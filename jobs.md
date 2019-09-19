@@ -74,7 +74,7 @@ The order is by created_at DESC.
 
 ### Definition
 
-**GET /api/v1/jobs**
+**GET /api/jobs**
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/jobs?page=3&per_page=25`
@@ -94,7 +94,7 @@ The order is by created_at DESC.
 
 ### Definition
 
-**GET /api/v1/jobs**
+**GET /api/jobs**
 
 ### Example Request
 `$ curl https://wedo.co.nz/api/jobs/list?page=3&per_page=25`
@@ -126,11 +126,11 @@ Depending on `service_category` and `service_subcategory` there are available sp
 
 ### Definition
 
-**POST /api/v1/jobs**
+**POST /api/jobs**
 
 ### Example request
 
-`$ curl -X POST https://wedo.co.nz/api/v1/jobs`
+`$ curl -X POST https://wedo.co.nz/api/jobs`
 
 ### Example response
 ```
@@ -249,11 +249,11 @@ Depending on `service_category_id` and `service_subcategory_id` there are availa
 
 ### Definition
 
-**PUT /api/v1/jobs/\<id\>**
+**PUT /api/jobs/\<id\>**
 
 ### Example request
 
-`$ curl -X PUT https://wedo.co.nz/api/v1/jobs/<id> -d '{"service_category_id":"handyperson"}'`
+`$ curl -X PUT https://wedo.co.nz/api/jobs/<id> -d '{"service_category_id":"handyperson"}'`
 
 ### Example response
 ```
