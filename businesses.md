@@ -52,10 +52,10 @@ The schema defines all the fields that exist for a `business` object.
 
 ### Definition
 
-**GET /api/v1/businesses**
+**GET /api/businesses**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/businesses?page=3&per_page=25`
+`$ curl https://wedo.co.nz/api/businesses?page=3&per_page=25`
 
 
 ### Example response
@@ -91,10 +91,10 @@ The schema defines all the fields that exist for a `business` object.
 
 ### Definition
 
-**GET /api/v1/businesses/\<id\>**
+**GET /api/businesses/\<id\>**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/businesses/<id>`
+`$ curl https://wedo.co.nz/api/businesses/<id>`
 
 
 ### Example response
@@ -135,10 +135,10 @@ The schema defines all the fields that exist for a `review` object.
 
 ### Definition
 
-**GET /api/v1/businesses/\<id\>/reviews**
+**GET /api/businesses/\<id\>/reviews**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/businesses/\<id\>/reviews?page=3&per_page=25`
+`$ curl https://wedo.co.nz/api/businesses/\<id\>/reviews?page=3&per_page=25`
 
 ### Example response
 ```
@@ -174,10 +174,10 @@ Add seeker review to provider.
 
 ### Definition
 
-**POST /api/v1/businesses/\<id\>/reviews**
+**POST /api/businesses/\<id\>/reviews**
 
 ### Example Request
-`$ curl -X POST https://wedo.co.nz/api/v1/businesses/\<id\>/reviews`
+`$ curl -X POST https://wedo.co.nz/api/businesses/\<id\>/reviews`
 
 ### Example response
 ```
