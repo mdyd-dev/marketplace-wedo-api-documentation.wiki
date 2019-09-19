@@ -19,7 +19,7 @@ Returns error when `amount` or `promo_code_id` is invalid
 
 ### Definition
 
-**POST /api/v1/add-credits**
+**POST /api/add-credits**
 
 ### Example Request
 `$ curl -X POST https://wedo.co.nz/api/v1/add-credit`
