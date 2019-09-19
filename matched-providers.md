@@ -30,10 +30,10 @@ Retrieve up to 25 best `matched providers` for `job` described by ID
 
 ### Definition
 
-**GET /api/v1/jobs/\<id\>/matched-providers**
+**GET /api/jobs/matched-providers/<job_id>**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/jobs/123/matched-providers
+`$ curl https://wedo.co.nz/api/jobs/matched-providers/123
 
 ### Example response
 ```
