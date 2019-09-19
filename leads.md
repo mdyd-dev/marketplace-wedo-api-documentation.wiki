@@ -32,10 +32,10 @@ Get list of purchased leads.
 
 ### Definition
 
-**GET /api/v1/leads**
+**GET /api/leads**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/leads`
+`$ curl https://wedo.co.nz/api/leads`
 
 ### Example response
 
