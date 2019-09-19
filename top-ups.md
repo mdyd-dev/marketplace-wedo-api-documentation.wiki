@@ -32,10 +32,10 @@ Get list of purchased top ups.
 
 ### Definition
 
-**GET /api/v1/top-ups**
+**GET /api/top-ups**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/top-ups`
+`$ curl https://wedo.co.nz/api/top-ups`
 
 ### Example response
 
