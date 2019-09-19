@@ -36,10 +36,10 @@ Get list of payment requests done by current user (provider).
 
 ### Definition
 
-**GET /api/v1/payment-requests**
+**GET /api/payment-requests**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/v1/payment-requests`
+`$ curl https://wedo.co.nz/api/payment-requests`
 
 
 ### Example response
@@ -82,10 +82,10 @@ Add and sent payment request to user (seeker).
 
 ### Definition
 
-**POST /api/v1/payment-requests**
+**POST /api/payment-requests**
 
 ### Example Request
-`$ curl -X POST https://wedo.co.nz/api/v1/payment-requests`
+`$ curl -X POST https://wedo.co.nz/api/payment-requests`
 
 ### Example response
 ```
@@ -108,10 +108,10 @@ Pays payment request of user (provider).
 
 ### Definition
 
-**PUT /api/v1/payment-requests**
+**PUT /api/payment-requests**
 
 ### Example Request
-`$ curl -X PUT https://wedo.co.nz/api/v1/payment-requests/<id> -d '{"amount":1200}'`
+`$ curl -X PUT https://wedo.co.nz/api/payment-requests/<id> -d '{"amount":1200}'`
 
 ### Example response
 ```
