@@ -33,7 +33,7 @@ Retrieve promo code info, is it valid or expired, etc.
 
 ### Definition
 
-**GET /api/v1/promo-codes/**
+**GET /api/promo-codes/**
 
 ### Request Body
 
