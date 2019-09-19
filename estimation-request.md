@@ -8,10 +8,10 @@ Sends request for estimation to `matched provider` for `job` described by their 
 
 ### Definition
 
-**PUT /api/v1/jobs/\<jobid\>/estimation-request/\<providerid\>**
+**POST /api/jobs/estimation-request/\<job_id\>**
 
 ### Example Request
-`$ curl -X PUT https://wedo.co.nz/api/v1/jobs/123/estimation-request/321
+`$ curl -X POST https://wedo.co.nz/api/jobs/estimation-request/123 -d '{"provider_id": "321"}'`
 
 ### Example response
 ```
