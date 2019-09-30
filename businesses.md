@@ -116,49 +116,69 @@ The schema defines all the fields that exist for a `review` object.
 
 | Field name  | Type | Description |
 | --- | --- | --- |
-| id | `string` | |
-| reviewer_avatar  | `string` | |
-| reviewer_name  | `string` | |
-| review_content  | `string` | |
-| reviewer_city  | `string` | |
-| rate | `integer` |
-| comment | `text` |
+| id | `String` | |
+| created_at | `String` | |
+| rating | `String` | number from 1 to 5 |
+| first_name | `String` | reviewer first name |
+| suburb | `String` | name of suburb where job was done, it contains city name |
+| review | `String` | review text |
+| user -> default -> id | `String` | reviewer user id |
+| user -> default -> avatar -> url | `String` | reviewer user avatar url |
+| user -> default -> avatar -> mini | `String` | reviewer user small avatar url |
 
 ### Arguments
 | Name  | Description |
-| --- | --- | 
+| --- | --- |
+| business_id | `String` | 
 | page | Current page of the collection. Default: `1` |
 | per_page | Maximum number of items to be returned in result set. Default: `20` |
-| search | Limit results to those matching a string. |
-| order | Order sort attribute ascending or descending. `desc` or `asc`. Default: `desc` |
-| orderby | Sort collection by object attribute. Default: `created_at`. One of: _provide proper fields_ |
 
 ### Definition
 
-**GET /api/businesses/\<id\>/reviews**
+**GET /api/businesses/reviews**
 
 ### Example Request
-`$ curl https://wedo.co.nz/api/businesses/\<id\>/reviews?page=3&per_page=25`
+`$ curl https://wedo.co.nz/api/businesses/reviews`
 
 ### Example response
+Reviews are sorted descending on `created_at`
 ```
-{
-  "total_items_count": 23,
-  "items": [
-    {
-      "id": "6",
-      "reviewer_avatar": "https://some-avatar.png",
-      ...
-     "rate": 3
-    },
-    {
-      "id": "9",
-      "reviewer_avatar": "https://another-avatar.png",
-      ...
-      "rate": 4     
+[
+  {
+    "id": "2702225",
+    "created_at": "2019-09-30T07:25:59.516Z",
+    "rating": "4",
+    "first_name": "seeker-1",
+    "suburb": "Auckland CBD",
+    "review": null,
+    "user": {
+      "default": {
+        "id": "50658",
+        "avatar": {
+          "url": "https://uploads.staging.oregon.platform-os.com/instances/963/uploads/images/custom_image/image/9814/image.jpg",
+          "mini": "https://uploads.staging.oregon.platform-os.com/instances/963/uploads/images/custom_image/image/9814/mini_image.jpg"
+        }
+      }
     }
-  ]
-}
+  },
+  {
+    "id": "2702224",
+    "created_at": "2019-09-30T07:25:10.944Z",
+    "rating": "5",
+    "first_name": "seeker-1",
+    "suburb": "Auckland CBD",
+    "review": "Great work",
+    "user": {
+      "default": {
+        "id": "50658",
+        "avatar": {
+          "url": "https://uploads.staging.oregon.platform-os.com/instances/963/uploads/images/custom_image/image/9814/image.jpg",
+          "mini": "https://uploads.staging.oregon.platform-os.com/instances/963/uploads/images/custom_image/image/9814/mini_image.jpg"
+        }
+      }
+    }
+  }
+]
 ```
 
 ***
