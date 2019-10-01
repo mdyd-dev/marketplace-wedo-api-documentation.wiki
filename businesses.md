@@ -4,6 +4,7 @@
 * [Retrieve a Business](#retrieve-a-business)
 * [List reviews](#list-reviews)
 * [Add review](#add-review)
+* [Add review](#edit-review)
 ***
 
 ## Schema
