@@ -62,7 +62,7 @@ Logs out the current user
 
 ### Definition:
 
-GET /api/v1/user/logout
+GET /api/user/logout
 
 ## Retrieve user data
 
