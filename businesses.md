@@ -230,7 +230,7 @@ Add seeker review to provider.
 **PUT /api/businesses/reviews**
 
 ### Example Request
-`$ curl -X POST -H 'Accept: application/json' -H 'Content-Type: application/json' -H 'UserTemporaryToken: NDk1NTd8MTU3MTEyOTY4OA==--79cc150d2b8c43ef040900d164850537cba641ae' -d '{"review_id": "2717330","job_id":"1187","rating": 3, "review":"Not so great, on second thought"}' "https://wedo-qa.staging.oregon.platform-os.com/api/businesses/reviews"`
+`$ curl -X PUT -H 'Accept: application/json' -H 'Content-Type: application/json' -H 'UserTemporaryToken: NDk1NTd8MTU3MTEyOTY4OA==--79cc150d2b8c43ef040900d164850537cba641ae' -d '{"review_id": "2717330","job_id":"1187","rating": 3, "review":"Not so great, on second thought"}' "https://wedo-qa.staging.oregon.platform-os.com/api/businesses/reviews"`
 
 ### Example response
 ```
