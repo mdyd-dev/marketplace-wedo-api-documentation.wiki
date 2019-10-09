@@ -25,34 +25,3 @@ Example response:
   }
 }
 ```
-
-### Errors
-
-```
-  {
-    "errors":[{"message":"Provider doesn't have stripe payments enabled"}],
-    "result":null
-  }
-```
-This happens when a provider tries to accept the lead of the job, that has promo code associated with it, and the provider doesn't have stripe payments enabled.
-
-```
-  {
-    "errors":[{"message":"Expired promo code for the job"}],
-    "result":null
-  }
-```
-This happens when a provider has stripe payments enabled, but the job has promo code associated with it, and promo code is expired.
-
-```
-{
-  "errors":[{"message":"Unauthorized action with policy: quote_acceptable","locations":[{"line":3,"column":5}],"path":["form_submit"]}]
-}
-```
-This happens when user tries to accept a job, that can't be accepted (f.ex. already declined job).
-```
-{
-  "errors":[{"message":"Unauthorized action with policy: check_available_credits_balance","locations":[{"line":3,"column":5}],"path":["form_submit"]}]
-}
-```
-This happens when user tries to accept a job and doesn't have enough balance / free leads.
